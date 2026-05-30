@@ -1,0 +1,1 @@
+ALTER TABLE "etfs" ADD COLUMN "tracking_error" numeric(6, 4);

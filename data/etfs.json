@@ -1,0 +1,3262 @@
+[
+  {
+    "ticker": "NIFTYBEES",
+    "yahoo_ticker": "NIFTYBEES.NS",
+    "amfi_code": "140084",
+    "name": "Nippon India ETF Nifty 50 BeES",
+    "short_name": "Nifty 50 BeES",
+    "amc": "Nippon India",
+    "category": "Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "JUNIORBEES",
+    "yahoo_ticker": "JUNIORBEES.NS",
+    "amfi_code": "140085",
+    "name": "Nippon India ETF Nifty Next 50 Junior BeES",
+    "short_name": "Junior BeES",
+    "amc": "Nippon India",
+    "category": "Broad Market",
+    "index_tracked": "Nippon India ETF Nifty Next 50 Junior BeES"
+  },
+  {
+    "ticker": "LIQUIDBEES",
+    "yahoo_ticker": "LIQUIDBEES.NS",
+    "amfi_code": "140086",
+    "name": "Nippon India ETF Nifty 1D Rate Liquid BeES - DAILY IDCW Option",
+    "short_name": "Liquid BeES",
+    "amc": "Nippon India",
+    "category": "Debt / Liquid",
+    "index_tracked": "Government Securities"
+  },
+  {
+    "ticker": "BANKBEES",
+    "yahoo_ticker": "BANKBEES.NS",
+    "amfi_code": "140087",
+    "name": "Nippon India ETF Nifty Bank BeES",
+    "short_name": "Bank BeES",
+    "amc": "Nippon India",
+    "category": "Sectoral — Banking",
+    "index_tracked": "Nifty Bank"
+  },
+  {
+    "ticker": "GOLDBEES",
+    "yahoo_ticker": "GOLDBEES.NS",
+    "amfi_code": "140088",
+    "name": "Nippon India ETF Gold BeES",
+    "short_name": "Gold BeES",
+    "amc": "Nippon India",
+    "category": "Gold & Silver",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "GOLDBETA",
+    "yahoo_ticker": "GOLDBETA.NS",
+    "amfi_code": "105463",
+    "name": "UTI GOLD Exchange Traded Fund",
+    "short_name": "GOLDBETA",
+    "amc": "UTI",
+    "category": "Commodity",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "GOLD1",
+    "yahoo_ticker": "GOLD1.NS",
+    "amfi_code": "106193",
+    "name": "KOTAK GOLD ETF",
+    "short_name": "GOLD1",
+    "amc": "Kotak",
+    "category": "Commodity",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "PSUBNKBEES",
+    "yahoo_ticker": "PSUBNKBEES.NS",
+    "amfi_code": "140089",
+    "name": "Nippon India ETF Nifty PSU Bank BeES",
+    "short_name": "PSU Bank BeES",
+    "amc": "Nippon India",
+    "category": "Sectoral — PSU Bank",
+    "index_tracked": "Nifty PSU Bank"
+  },
+  {
+    "ticker": "PSUBANK",
+    "yahoo_ticker": "PSUBANK.NS",
+    "amfi_code": "106929",
+    "name": "Kotak Nifty PSU Bank ETF",
+    "short_name": "PSUBANK",
+    "amc": "Kotak",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty PSU Bank"
+  },
+  {
+    "ticker": "QGOLDHALF",
+    "yahoo_ticker": "QGOLDHALF.NS",
+    "amfi_code": "107693",
+    "name": "Quantum Gold Fund",
+    "short_name": "QGOLDHALF",
+    "amc": "Quantum",
+    "category": "Commodity",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "QNIFTY",
+    "yahoo_ticker": "QNIFTY.NS",
+    "amfi_code": "108479",
+    "name": "Quantum Nifty 50 ETF",
+    "short_name": "QNIFTY",
+    "amc": "Quantum",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "SHARIABEES",
+    "yahoo_ticker": "SHARIABEES.NS",
+    "amfi_code": "140094",
+    "name": "Nippon India ETF Nifty 50 Shariah BeES",
+    "short_name": "SHARIABEES",
+    "amc": "Nippon India",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Shariah"
+  },
+  {
+    "ticker": "SETFGOLD",
+    "yahoo_ticker": "SETFGOLD.NS",
+    "amfi_code": "111954",
+    "name": "SBI Gold ETF",
+    "short_name": "SBI Gold ETF",
+    "amc": "SBI",
+    "category": "Gold & Silver",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "NIFTY1",
+    "yahoo_ticker": "NIFTY1.NS",
+    "amfi_code": "112351",
+    "name": "Kotak Nifty 50 ETF",
+    "short_name": "HDFC Nifty Next 50",
+    "amc": "HDFC",
+    "category": "Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "HNGSNGBEES",
+    "yahoo_ticker": "HNGSNGBEES.NS",
+    "amfi_code": "140095",
+    "name": "Nippon India ETF Hang Seng BeES",
+    "short_name": "HNGSNGBEES",
+    "amc": "Nippon India",
+    "category": "International",
+    "index_tracked": "Hang Seng Index"
+  },
+  {
+    "ticker": "IVZINGOLD",
+    "yahoo_ticker": "IVZINGOLD.NS",
+    "amfi_code": "112368",
+    "name": "Invesco India Gold Exchange Traded Fund",
+    "short_name": "IVZINGOLD",
+    "amc": "Invesco",
+    "category": "Commodity",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "MOM50",
+    "yahoo_ticker": "MOM50.NS",
+    "amfi_code": "113069",
+    "name": "Motilal Oswal Nifty 50 ETF",
+    "short_name": "MO Momentum 30 ETF",
+    "amc": "Motilal Oswal",
+    "category": "Factor / Smart Beta",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "HDFCGOLD",
+    "yahoo_ticker": "HDFCGOLD.NS",
+    "amfi_code": "113049",
+    "name": "HDFC Gold ETF - Growth Option",
+    "short_name": "HDFC Gold ETF",
+    "amc": "HDFC",
+    "category": "Gold & Silver",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "GOLDIETF",
+    "yahoo_ticker": "GOLDIETF.NS",
+    "amfi_code": "113076",
+    "name": "ICICI Prudential Gold ETF",
+    "short_name": "GOLDIETF",
+    "amc": "ICICI Prudential",
+    "category": "Commodity",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "INFRABEES",
+    "yahoo_ticker": "INFRABEES.NS",
+    "amfi_code": "140102",
+    "name": "Nippon India ETF Nifty Infrastructure BeES",
+    "short_name": "Infra BeES",
+    "amc": "Nippon India",
+    "category": "Sectoral — Infrastructure",
+    "index_tracked": "Nifty Infra"
+  },
+  {
+    "ticker": "AXISGOLD",
+    "yahoo_ticker": "AXISGOLD.NS",
+    "amfi_code": "113434",
+    "name": "Axis Gold ETF",
+    "short_name": "Axis Gold ETF",
+    "amc": "Axis",
+    "category": "Gold & Silver",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "MOM100",
+    "yahoo_ticker": "MOM100.NS",
+    "amfi_code": "114456",
+    "name": "Motilal Oswal Nifty Midcap 100 ETF",
+    "short_name": "Motilal Oswal M100",
+    "amc": "Motilal Oswal",
+    "category": "Broad Market",
+    "index_tracked": "Nifty Midcap 100"
+  },
+  {
+    "ticker": "MON100",
+    "yahoo_ticker": "MON100.NS",
+    "amfi_code": "114984",
+    "name": "Motilal Oswal Nasdaq 100 ETF (MOFN100)",
+    "short_name": "MO Nasdaq 100 ETF",
+    "amc": "Motilal Oswal",
+    "category": "International (INR)",
+    "index_tracked": "Nasdaq100"
+  },
+  {
+    "ticker": "BSLGOLDETF",
+    "yahoo_ticker": "BSLGOLDETF.NS",
+    "amfi_code": "115127",
+    "name": "Aditya Birla Sun Life Gold ETF",
+    "short_name": "ABSL Gold ETF",
+    "amc": "Aditya Birla",
+    "category": "Gold & Silver",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "IVZINNIFTY",
+    "yahoo_ticker": "IVZINNIFTY.NS",
+    "amfi_code": "115284",
+    "name": "Invesco India Nifty 50 Exchange Traded Fund",
+    "short_name": "IVZINNIFTY",
+    "amc": "Invesco",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "BSLNIFTY",
+    "yahoo_ticker": "BSLNIFTY.NS",
+    "amfi_code": "115512",
+    "name": "Aditya Birla Sun Life Nifty 50 ETF",
+    "short_name": "ABSL Nifty 50 ETF",
+    "amc": "Aditya Birla",
+    "category": "Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "LICMFGOLD",
+    "yahoo_ticker": "LICMFGOLD.NS",
+    "amfi_code": null,
+    "name": "Gold",
+    "short_name": "LICMFGOLD",
+    "amc": null,
+    "category": "Commodity",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "NIFTYIETF",
+    "yahoo_ticker": "NIFTYIETF.NS",
+    "amfi_code": "121366",
+    "name": "ICICI Prudential Nifty 50 ETF",
+    "short_name": "NIFTYIETF",
+    "amc": "ICICI Prudential",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "NIF100BEES",
+    "yahoo_ticker": "NIF100BEES.NS",
+    "amfi_code": "121146",
+    "name": "Nippon India ETF Nifty 100",
+    "short_name": "NIF100BEES",
+    "amc": "Nippon India",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 100 TRI"
+  },
+  {
+    "ticker": "NIF100IETF",
+    "yahoo_ticker": "NIF100IETF.NS",
+    "amfi_code": "123004",
+    "name": "ICICI Prudential Nifty 100 ETF",
+    "short_name": "NIF100IETF",
+    "amc": "ICICI Prudential",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 100"
+  },
+  {
+    "ticker": "CPSEETF",
+    "yahoo_ticker": "CPSEETF.NS",
+    "amfi_code": "140107",
+    "name": "CPSE ETF",
+    "short_name": "CPSEETF",
+    "amc": null,
+    "category": "Thematic - PSU",
+    "index_tracked": "CPSE ETF"
+  },
+  {
+    "ticker": "CONSUMBEES",
+    "yahoo_ticker": "CONSUMBEES.NS",
+    "amfi_code": "128331",
+    "name": "Nippon India ETF Nifty India Consumption",
+    "short_name": "CONSUMBEES",
+    "amc": "Nippon India",
+    "category": "Sectoral - FMCG",
+    "index_tracked": "Nifty India Consumption TRI"
+  },
+  {
+    "ticker": "DIVOPPBEES",
+    "yahoo_ticker": "DIVOPPBEES.NS",
+    "amfi_code": "128639",
+    "name": "Nippon India ETF Nifty Dividend Opportunities 50",
+    "short_name": "Dividend Opportunities BeES",
+    "amc": "Nippon India",
+    "category": "Factor / Smart Beta",
+    "index_tracked": "Nifty Dividend Opportunities 50 TRI"
+  },
+  {
+    "ticker": "SENSEXIETF",
+    "yahoo_ticker": "SENSEXIETF.NS",
+    "amfi_code": "101705",
+    "name": "ICICI Prudential BSE Sensex ETF",
+    "short_name": "SENSEXIETF",
+    "amc": "ICICI Prudential",
+    "category": "Equity - Broad Market",
+    "index_tracked": "SENSEX"
+  },
+  {
+    "ticker": "BANKNIFTY1",
+    "yahoo_ticker": "BANKNIFTY1.NS",
+    "amfi_code": "133122",
+    "name": "Kotak Nifty Bank ETF",
+    "short_name": "BANKNIFTY1",
+    "amc": "Kotak",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty Bank"
+  },
+  {
+    "ticker": "LICNETFGSC",
+    "yahoo_ticker": "LICNETFGSC.NS",
+    "amfi_code": "133307",
+    "name": "LIC MF Nifty 8-13 yr G-Sec ETF",
+    "short_name": "LICNETFGSC",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "GSEC10 NSE Index"
+  },
+  {
+    "ticker": "SETFNIFBK",
+    "yahoo_ticker": "SETFNIFBK.NS",
+    "amfi_code": "134008",
+    "name": "SBI Nifty Bank ETF",
+    "short_name": "SETFNIFBK",
+    "amc": "SBI",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty Bank"
+  },
+  {
+    "ticker": "SETFNN50",
+    "yahoo_ticker": "SETFNN50.NS",
+    "amfi_code": "134013",
+    "name": "SBI Nifty Next 50 ETF",
+    "short_name": "SBI Nifty Next 50 ETF",
+    "amc": "SBI",
+    "category": "Broad Market",
+    "index_tracked": "Nifty Next 50"
+  },
+  {
+    "ticker": "NV20BEES",
+    "yahoo_ticker": "NV20BEES.NS",
+    "amfi_code": "134782",
+    "name": "Nippon India ETF Nifty 50 Value 20",
+    "short_name": "NV20BEES",
+    "amc": "Nippon India",
+    "category": "Smart Beta - Value",
+    "index_tracked": "Nifty50 Value20 TRI"
+  },
+  {
+    "ticker": "SETFNIF50",
+    "yahoo_ticker": "SETFNIF50.NS",
+    "amfi_code": "135106",
+    "name": "SBI Nifty 50 ETF",
+    "short_name": "SBI Nifty 50 ETF",
+    "amc": "SBI",
+    "category": "Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "NIFTYBETA",
+    "yahoo_ticker": "NIFTYBETA.NS",
+    "amfi_code": "135320",
+    "name": "UTI Nifty 50 ETF",
+    "short_name": "NIFTYBETA",
+    "amc": "UTI",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "SENSEXBETA",
+    "yahoo_ticker": "SENSEXBETA.NS",
+    "amfi_code": "135321",
+    "name": "UTI BSE Sensex ETF",
+    "short_name": "SENSEXBETA",
+    "amc": "UTI",
+    "category": "Equity - Broad Market",
+    "index_tracked": "SENSEX"
+  },
+  {
+    "ticker": "LICNETFN50",
+    "yahoo_ticker": "LICNETFN50.NS",
+    "amfi_code": "135607",
+    "name": "LIC MF Nifty 50 ETF",
+    "short_name": "LICNETFN50",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "LICNETFSEN",
+    "yahoo_ticker": "LICNETFSEN.NS",
+    "amfi_code": "135672",
+    "name": "LIC MF BSE Sensex ETF",
+    "short_name": "LICNETFSEN",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "SENSEX"
+  },
+  {
+    "ticker": "NV20",
+    "yahoo_ticker": "NV20.NS",
+    "amfi_code": "135744",
+    "name": "Kotak Nifty 50 Value 20 ETF - Payout of Income Distribution cum capital withdrawal option",
+    "short_name": "NV20",
+    "amc": "Kotak",
+    "category": "Smart Beta - Value",
+    "index_tracked": "Nifty50 Value 20"
+  },
+  {
+    "ticker": "HDFCNIFTY",
+    "yahoo_ticker": "HDFCNIFTY.NS",
+    "amfi_code": "135853",
+    "name": "HDFC NIFTY 50 ETF - Growth Plan",
+    "short_name": "HDFC Nifty 50 ETF",
+    "amc": "HDFC",
+    "category": "Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "HDFCSENSEX",
+    "yahoo_ticker": "HDFCSENSEX.NS",
+    "amfi_code": "135854",
+    "name": "HDFC BSE Sensex ETF - Growth Plan",
+    "short_name": "HDFCSENSEX",
+    "amc": "HDFC",
+    "category": "Equity - Broad Market",
+    "index_tracked": "SENSEX"
+  },
+  {
+    "ticker": "LICNFNHGP",
+    "yahoo_ticker": "LICNFNHGP.NS",
+    "amfi_code": "136473",
+    "name": "LIC MF Nifty 100 ETF",
+    "short_name": "LICNFNHGP",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 100"
+  },
+  {
+    "ticker": "SETF10GILT",
+    "yahoo_ticker": "SETF10GILT.NS",
+    "amfi_code": "139430",
+    "name": "SBI Nifty 10 yr Benchmark G-Sec ETF",
+    "short_name": "SETF10GILT",
+    "amc": "SBI",
+    "category": "Debt",
+    "index_tracked": "Nifty 10 yr Benchmark G-Sec Index"
+  },
+  {
+    "ticker": "NV20IETF",
+    "yahoo_ticker": "NV20IETF.NS",
+    "amfi_code": "139455",
+    "name": "ICICI Prudential Nifty50 Value 20 ETF",
+    "short_name": "NV20IETF",
+    "amc": "ICICI Prudential",
+    "category": "Smart Beta - Value",
+    "index_tracked": "Nifty50 Value 20"
+  },
+  {
+    "ticker": "MIDSELIETF",
+    "yahoo_ticker": "MIDSELIETF.NS",
+    "amfi_code": "139519",
+    "name": "ICICI Prudential BSE Midcap Select ETF",
+    "short_name": "MIDSELIETF",
+    "amc": "ICICI Prudential",
+    "category": "Equity - Midcap",
+    "index_tracked": "S&P BSE Midcap Select Index"
+  },
+  {
+    "ticker": "LTGILTBEES",
+    "yahoo_ticker": "LTGILTBEES.NS",
+    "amfi_code": "139496",
+    "name": "Nippon India ETF Nifty 8-13 yr G-Sec Long Term Gilt",
+    "short_name": "LTGILTBEES",
+    "amc": "Nippon India",
+    "category": "Debt",
+    "index_tracked": "NIFTY 8-13 yr G-Sec Index"
+  },
+  {
+    "ticker": "IDFNIFTYET",
+    "yahoo_ticker": "IDFNIFTYET.NS",
+    "amfi_code": "139839",
+    "name": "BANDHAN Nifty 50 ETF",
+    "short_name": "IDFNIFTYET",
+    "amc": "Bandhan",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "AXISNIFTY",
+    "yahoo_ticker": "AXISNIFTY.NS",
+    "amfi_code": "141545",
+    "name": "Axis Nifty 50 ETF",
+    "short_name": "Axis Nifty ETF",
+    "amc": "Axis",
+    "category": "Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "LOWVOLIETF",
+    "yahoo_ticker": "LOWVOLIETF.NS",
+    "amfi_code": "141596",
+    "name": "ICICI Prudential Nifty 100 Low Volatility 30 ETF",
+    "short_name": "DSP Nifty 50 EW ETF",
+    "amc": "DSP",
+    "category": "Factor / Smart Beta",
+    "index_tracked": "Nifty 100 Low Volatility 30 Index"
+  },
+  {
+    "ticker": "NEXT50BETA",
+    "yahoo_ticker": "NEXT50BETA.NS",
+    "amfi_code": "141665",
+    "name": "UTI Nifty Next 50 Exchange Traded Fund",
+    "short_name": "NEXT50BETA",
+    "amc": "UTI",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Next 50"
+  },
+  {
+    "ticker": "ICICIB22",
+    "yahoo_ticker": "ICICIB22.NS",
+    "amfi_code": "141957",
+    "name": "BHARAT 22 ETF",
+    "short_name": "ICICI Bank ETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral — Banking",
+    "index_tracked": "S&P BSE BHARAT 22 index"
+  },
+  {
+    "ticker": "LIQUIDETF",
+    "yahoo_ticker": "LIQUIDETF.NS",
+    "amfi_code": null,
+    "name": "Nifty1D rate index",
+    "short_name": "LIQUIDETF",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty1D rate index"
+  },
+  {
+    "ticker": "BSE500IETF",
+    "yahoo_ticker": "BSE500IETF.NS",
+    "amfi_code": "143247",
+    "name": "ICICI Prudential BSE 500 ETF",
+    "short_name": "BSE500IETF",
+    "amc": "ICICI Prudential",
+    "category": "Equity - Broad Market",
+    "index_tracked": "S&P BSE 500 index"
+  },
+  {
+    "ticker": "NEXT50IETF",
+    "yahoo_ticker": "NEXT50IETF.NS",
+    "amfi_code": "144587",
+    "name": "ICICI Prudential Nifty Next 50 ETF",
+    "short_name": "NEXT50IETF",
+    "amc": "ICICI Prudential",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Next 50"
+  },
+  {
+    "ticker": "LIQUIDIETF",
+    "yahoo_ticker": "LIQUIDIETF.NS",
+    "amfi_code": "144947",
+    "name": "ICICI Prudential BSE Liquid Rate ETF - IDCW",
+    "short_name": "ICICI Liquid ETF",
+    "amc": "ICICI Prudential",
+    "category": "Debt / Liquid",
+    "index_tracked": "S&P BSE Liquid Rate Index"
+  },
+  {
+    "ticker": "NIFTYETF",
+    "yahoo_ticker": "NIFTYETF.NS",
+    "amfi_code": "145633",
+    "name": "Mirae Asset Nifty 50 ETF",
+    "short_name": "NIFTYETF",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50"
+  },
+  {
+    "ticker": "SBIETFQLTY",
+    "yahoo_ticker": "SBIETFQLTY.NS",
+    "amfi_code": "145648",
+    "name": "SBI Nifty 200 Quality 30 ETF",
+    "short_name": "SBIETFQLTY",
+    "amc": "SBI",
+    "category": "Smart Beta - Quality",
+    "index_tracked": "Nifty 200 Quality 30 Index"
+  },
+  {
+    "ticker": "ABSLNN50ET",
+    "yahoo_ticker": "ABSLNN50ET.NS",
+    "amfi_code": "145881",
+    "name": "Aditya Birla Sunlife Nifty Next 50 ETF",
+    "short_name": "ABSLNN50ET",
+    "amc": "Aditya Birla",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Next 50"
+  },
+  {
+    "ticker": "NETF",
+    "yahoo_ticker": "NETF.NS",
+    "amfi_code": "145801",
+    "name": "Tata Nifty 50 Exchange Traded Fund",
+    "short_name": "NETF",
+    "amc": "Tata",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Tata Nifty 50 Exchange Traded Fund"
+  },
+  {
+    "ticker": "MID150BEES",
+    "yahoo_ticker": "MID150BEES.NS",
+    "amfi_code": "146271",
+    "name": "Nippon India ETF Nifty Midcap 150",
+    "short_name": "MID150BEES",
+    "amc": "Nippon India",
+    "category": "Equity - Midcap",
+    "index_tracked": "Nifty Midcap 150 TRI"
+  },
+  {
+    "ticker": "SNXT50BETA",
+    "yahoo_ticker": "SNXT50BETA.NS",
+    "amfi_code": "146388",
+    "name": "UTI - BSE Sensex Next 50 Exchange Traded Fund",
+    "short_name": "SNXT50BETA",
+    "amc": "UTI",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE Sensex Next 50"
+  },
+  {
+    "ticker": "BANKIETF",
+    "yahoo_ticker": "BANKIETF.NS",
+    "amfi_code": "147483",
+    "name": "ICICI Prudential Nifty Bank ETF",
+    "short_name": "ICICI Nifty Bank ETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral — Banking",
+    "index_tracked": "Nifty Bank"
+  },
+  {
+    "ticker": "PVTBANIETF",
+    "yahoo_ticker": "PVTBANIETF.NS",
+    "amfi_code": "147530",
+    "name": "ICICI Prudential Nifty Private Bank ETF",
+    "short_name": "PVTBANIETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty Private Bank Index"
+  },
+  {
+    "ticker": "NPBET",
+    "yahoo_ticker": "NPBET.NS",
+    "amfi_code": "147614",
+    "name": "Tata Nifty Private Bank Exchange Traded Fund",
+    "short_name": "NPBET",
+    "amc": "Tata",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty Private Bank Index"
+  },
+  {
+    "ticker": "ABSLBANETF",
+    "yahoo_ticker": "ABSLBANETF.NS",
+    "amfi_code": "147735",
+    "name": "Aditya Birla Sun Life Nifty Bank ETF",
+    "short_name": "ABSL Banking ETF",
+    "amc": "Aditya Birla",
+    "category": "Sectoral — Banking",
+    "index_tracked": "Nifty Bank"
+  },
+  {
+    "ticker": "EBBETF0430",
+    "yahoo_ticker": "EBBETF0430.NS",
+    "amfi_code": "147849",
+    "name": "Bharat Bond ETF - April 2030",
+    "short_name": "EBBETF0430",
+    "amc": null,
+    "category": "Debt",
+    "index_tracked": "Nifty BHARAT Bond"
+  },
+  {
+    "ticker": "MIDCAPIETF",
+    "yahoo_ticker": "MIDCAPIETF.NS",
+    "amfi_code": "147921",
+    "name": "ICICI Prudential Nifty Midcap 150 ETF",
+    "short_name": "MIDCAPIETF",
+    "amc": "ICICI Prudential",
+    "category": "Equity - Midcap",
+    "index_tracked": "Nifty Midcap 150"
+  },
+  {
+    "ticker": "NEXT50",
+    "yahoo_ticker": "NEXT50.NS",
+    "amfi_code": "147906",
+    "name": "Mirae Asset Nifty Next 50 ETF",
+    "short_name": "ICICI Nifty Next 50",
+    "amc": "ICICI Prudential",
+    "category": "Broad Market",
+    "index_tracked": "Nifty Next 50"
+  },
+  {
+    "ticker": "ITBEES",
+    "yahoo_ticker": "ITBEES.NS",
+    "amfi_code": "148408",
+    "name": "Nippon India ETF Nifty IT",
+    "short_name": "IT BeES",
+    "amc": "Nippon India",
+    "category": "Sectoral — IT",
+    "index_tracked": "Nifty IT TRI"
+  },
+  {
+    "ticker": "EBBETF0431",
+    "yahoo_ticker": "EBBETF0431.NS",
+    "amfi_code": "148445",
+    "name": "BHARAT Bond ETF- April 2031",
+    "short_name": "Bharat Bond ETF 2031",
+    "amc": "Edelweiss",
+    "category": "Debt / Liquid",
+    "index_tracked": "Nifty BHARAT Bond"
+  },
+  {
+    "ticker": "ALPL30IETF",
+    "yahoo_ticker": "ALPL30IETF.NS",
+    "amfi_code": "148456",
+    "name": "ICICI Prudential Nifty Alpha Low- Volatility 30 ETF",
+    "short_name": "ALPL30IETF",
+    "amc": "ICICI Prudential",
+    "category": "Smart Beta - Alpha",
+    "index_tracked": "Nifty Alpha Low-Volatility 30 Index"
+  },
+  {
+    "ticker": "ITIETF",
+    "yahoo_ticker": "ITIETF.NS",
+    "amfi_code": "148466",
+    "name": "ICICI Prudential Nifty IT ETF",
+    "short_name": "ITIETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral - Technology",
+    "index_tracked": "Nifty IT Index"
+  },
+  {
+    "ticker": "HDFCNIFBAN",
+    "yahoo_ticker": "HDFCNIFBAN.NS",
+    "amfi_code": "148461",
+    "name": "HDFC NIFTY Bank ETF - GROWTH",
+    "short_name": "HDFCNIFBAN",
+    "amc": "HDFC",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty Bank"
+  },
+  {
+    "ticker": "BANKBETA",
+    "yahoo_ticker": "BANKBETA.NS",
+    "amfi_code": "148173",
+    "name": "UTI Nifty Bank ETF",
+    "short_name": "BANKBETA",
+    "amc": "UTI",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty Bank"
+  },
+  {
+    "ticker": "SBIETFIT",
+    "yahoo_ticker": "SBIETFIT.NS",
+    "amfi_code": "148542",
+    "name": "SBI Nifty IT ETF",
+    "short_name": "SBIETFIT",
+    "amc": "SBI",
+    "category": "Sectoral - Technology",
+    "index_tracked": "Nifty IT Index"
+  },
+  {
+    "ticker": "SBIETFPB",
+    "yahoo_ticker": "SBIETFPB.NS",
+    "amfi_code": "148541",
+    "name": "SBI Nifty Private Bank ETF",
+    "short_name": "SBIETFPB",
+    "amc": "SBI",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty Private Bank Index"
+  },
+  {
+    "ticker": "AXISBNKETF",
+    "yahoo_ticker": "AXISBNKETF.NS",
+    "amfi_code": "148559",
+    "name": "Axis NIFTY Bank ETF",
+    "short_name": "AXISBNKETF",
+    "amc": "Axis",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty Bank"
+  },
+  {
+    "ticker": "ESG",
+    "yahoo_ticker": "ESG.NS",
+    "amfi_code": "148572",
+    "name": "Mirae Asset Nifty 100 ESG Sector Leaders ETF",
+    "short_name": "ESG",
+    "amc": "Mirae Asset",
+    "category": "Thematic - ESG",
+    "index_tracked": "NIFTY100 ESG SECTOR LEADERS"
+  },
+  {
+    "ticker": "MOGSEC",
+    "yahoo_ticker": "MOGSEC.NS",
+    "amfi_code": "148620",
+    "name": "Motilal Oswal Nifty 5 year Benchmark G-sec ETF",
+    "short_name": "MO 5Y G-Sec ETF",
+    "amc": "Motilal Oswal",
+    "category": "Debt / Liquid",
+    "index_tracked": "Nifty 5 yr Benchmark G-Sec Index"
+  },
+  {
+    "ticker": "IT",
+    "yahoo_ticker": "IT.NS",
+    "amfi_code": "148763",
+    "name": "Kotak Nifty IT ETF",
+    "short_name": "IT",
+    "amc": "Kotak",
+    "category": "Sectoral - Technology",
+    "index_tracked": "NIFTY IT Index"
+  },
+  {
+    "ticker": "AXISTECETF",
+    "yahoo_ticker": "AXISTECETF.NS",
+    "amfi_code": "148799",
+    "name": "Axis IT ETF",
+    "short_name": "AXISTECETF",
+    "amc": "Axis",
+    "category": "Sectoral - Technology",
+    "index_tracked": "NIFTY IT Index"
+  },
+  {
+    "ticker": "GILT5YBEES",
+    "yahoo_ticker": "GILT5YBEES.NS",
+    "amfi_code": "148800",
+    "name": "Nippon India ETF Nifty 5 yr Benchmark G-Sec",
+    "short_name": "Gilt 5Y BeES",
+    "amc": "Nippon India",
+    "category": "Debt / Liquid",
+    "index_tracked": "Nifty 5 yr Benchmark G-Sec Index"
+  },
+  {
+    "ticker": "MAFANG",
+    "yahoo_ticker": "MAFANG.NS",
+    "amfi_code": "148927",
+    "name": "Mirae Asset NYSE FANG + ETF",
+    "short_name": "Mirae FANG+ ETF",
+    "amc": "Mirae Asset",
+    "category": "International (INR)",
+    "index_tracked": "NYSE FANG+ Total Return Index"
+  },
+  {
+    "ticker": "AXISHCETF",
+    "yahoo_ticker": "AXISHCETF.NS",
+    "amfi_code": "148934",
+    "name": "Axis NIFTY Healthcare ETF",
+    "short_name": "AXISHCETF",
+    "amc": "Axis",
+    "category": "Sectoral - Healthcare",
+    "index_tracked": "Nifty Healthcare Index"
+  },
+  {
+    "ticker": "HEALTHIETF",
+    "yahoo_ticker": "HEALTHIETF.NS",
+    "amfi_code": "148957",
+    "name": "ICICI Prudential Nifty Healthcare ETF",
+    "short_name": "HEALTHIETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral - Healthcare",
+    "index_tracked": "Nifty Healthcare Index"
+  },
+  {
+    "ticker": "PHARMABEES",
+    "yahoo_ticker": "PHARMABEES.NS",
+    "amfi_code": "149008",
+    "name": "Nippon India Nifty Pharma ETF",
+    "short_name": "Pharma BeES",
+    "amc": "Nippon India",
+    "category": "Sectoral — Pharma",
+    "index_tracked": "Nifty Pharma TRI"
+  },
+  {
+    "ticker": "SBIETFCON",
+    "yahoo_ticker": "SBIETFCON.NS",
+    "amfi_code": "149041",
+    "name": "SBI Nifty Consumption ETF",
+    "short_name": "SBIETFCON",
+    "amc": "SBI",
+    "category": "Sectoral - FMCG",
+    "index_tracked": "Nifty India Consumption Index"
+  },
+  {
+    "ticker": "BFSI",
+    "yahoo_ticker": "BFSI.NS",
+    "amfi_code": "149105",
+    "name": "Mirae Asset Nifty Financial Services ETF",
+    "short_name": "BFSI",
+    "amc": "Mirae Asset",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty Financial Services Index"
+  },
+  {
+    "ticker": "FMCGIETF",
+    "yahoo_ticker": "FMCGIETF.NS",
+    "amfi_code": "149072",
+    "name": "ICICI Prudential Nifty FMCG ETF",
+    "short_name": "Nippon FMCG ETF",
+    "amc": "Nippon India",
+    "category": "Sectoral — FMCG",
+    "index_tracked": "Nifty FMCG Index"
+  },
+  {
+    "ticker": "AXISCETF",
+    "yahoo_ticker": "AXISCETF.NS",
+    "amfi_code": "149156",
+    "name": "Axis NIFTY India Consumption ETF",
+    "short_name": "AXISCETF",
+    "amc": "Axis",
+    "category": "Sectoral - FMCG",
+    "index_tracked": "NIFTY India Consumption Index"
+  },
+  {
+    "ticker": "MASPTOP50",
+    "yahoo_ticker": "MASPTOP50.NS",
+    "amfi_code": "149169",
+    "name": "Mirae Asset S&P 500 Top 50 ETF",
+    "short_name": "Mirae S&P 500 Top 50",
+    "amc": "Mirae Asset",
+    "category": "International (INR)",
+    "index_tracked": "S&P 500 Top 50 Total Return Index"
+  },
+  {
+    "ticker": "BSLSENETFG",
+    "yahoo_ticker": "BSLSENETFG.NS",
+    "amfi_code": "139581",
+    "name": "Aditya Birla Sun Life BSE Sensex ETF",
+    "short_name": "BSLSENETFG",
+    "amc": "Aditya Birla",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE SENSEX Index"
+  },
+  {
+    "ticker": "HEALTHY",
+    "yahoo_ticker": "HEALTHY.NS",
+    "amfi_code": "149262",
+    "name": "Aditya Birla Sun Life Nifty Healthcare ETF",
+    "short_name": "HEALTHY",
+    "amc": "Aditya Birla",
+    "category": "Sectoral - Healthcare",
+    "index_tracked": "Nifty Healthcare TRI"
+  },
+  {
+    "ticker": "CONSUMIETF",
+    "yahoo_ticker": "CONSUMIETF.NS",
+    "amfi_code": "149285",
+    "name": "ICICI Prudential Nifty India Consumption ETF",
+    "short_name": "CONSUMIETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral - FMCG",
+    "index_tracked": "Nifty India Consumption Index"
+  },
+  {
+    "ticker": "TECH",
+    "yahoo_ticker": "TECH.NS",
+    "amfi_code": "149293",
+    "name": "Aditya Birla Sun Life Nifty IT ETF",
+    "short_name": "TECH",
+    "amc": "Aditya Birla",
+    "category": "Sectoral - Technology",
+    "index_tracked": "Nifty IT TRI Index"
+  },
+  {
+    "ticker": "EQUAL50ADD",
+    "yahoo_ticker": "EQUAL50ADD.NS",
+    "amfi_code": "149286",
+    "name": "DSP Nifty 50 Equal Weight ETF",
+    "short_name": "EQUAL50ADD",
+    "amc": "DSP",
+    "category": "Equity - Broad Market",
+    "index_tracked": "NIFTY 50 Equal Weight Index"
+  },
+  {
+    "ticker": "MAHKTECH",
+    "yahoo_ticker": "MAHKTECH.NS",
+    "amfi_code": "149379",
+    "name": "Mirae Asset Hang Seng TECH ETF",
+    "short_name": "MAHKTECH",
+    "amc": "Mirae Asset",
+    "category": "International",
+    "index_tracked": "Hang Seng TECH Total Return Index"
+  },
+  {
+    "ticker": "BBETF0432",
+    "yahoo_ticker": "BBETF0432.NS",
+    "amfi_code": "149398",
+    "name": "BHARAT Bond ETF - April 2032",
+    "short_name": "BBETF0432",
+    "amc": null,
+    "category": "Debt",
+    "index_tracked": "Nifty BHARAT Bond Index - April 2032"
+  },
+  {
+    "ticker": "ALPHA",
+    "yahoo_ticker": "ALPHA.NS",
+    "amfi_code": "149397",
+    "name": "Kotak Nifty Alpha 50 ETF",
+    "short_name": "ALPHA",
+    "amc": "Kotak",
+    "category": "Smart Beta - Alpha",
+    "index_tracked": "NIFTY Alpha 50 Index"
+  },
+  {
+    "ticker": "MONQ50",
+    "yahoo_ticker": "MONQ50.NS",
+    "amfi_code": "149438",
+    "name": "Motilal Oswal Nasdaq Q50 ETF",
+    "short_name": "MONQ50",
+    "amc": "Motilal Oswal",
+    "category": "International",
+    "index_tracked": "Nasdaq Q-50 Total Return Index"
+  },
+  {
+    "ticker": "NIFTYADD",
+    "yahoo_ticker": "NIFTYADD.NS",
+    "amfi_code": "149392",
+    "name": "DSP Nifty 50 ETF",
+    "short_name": "NIFTYADD",
+    "amc": "DSP",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50 Index"
+  },
+  {
+    "ticker": "MIDQ50ADD",
+    "yahoo_ticker": "MIDQ50ADD.NS",
+    "amfi_code": "149403",
+    "name": "DSP Nifty Midcap 150 Quality 50 ETF",
+    "short_name": "MIDQ50ADD",
+    "amc": "DSP",
+    "category": "Smart Beta - Quality",
+    "index_tracked": "Nifty Midcap 150 Quality 50 Index"
+  },
+  {
+    "ticker": "AUTOIETF",
+    "yahoo_ticker": "AUTOIETF.NS",
+    "amfi_code": "149463",
+    "name": "ICICI Prudential Nifty Auto ETF",
+    "short_name": "ICICI Auto ETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral — Auto",
+    "index_tracked": "Nifty Auto Index"
+  },
+  {
+    "ticker": "AUTOBEES",
+    "yahoo_ticker": "AUTOBEES.NS",
+    "amfi_code": "149465",
+    "name": "Nippon India Nifty Auto ETF",
+    "short_name": "AUTOBEES",
+    "amc": "Nippon India",
+    "category": "Sectoral - Auto",
+    "index_tracked": "Nifty Auto TRI"
+  },
+  {
+    "ticker": "SILVERIETF",
+    "yahoo_ticker": "SILVERIETF.NS",
+    "amfi_code": "149464",
+    "name": "ICICI PRUDENTIAL SILVER ETF",
+    "short_name": "SILVERIETF",
+    "amc": "ICICI Prudential",
+    "category": "Commodity",
+    "index_tracked": "Domestic Price of Silver"
+  },
+  {
+    "ticker": "MAKEINDIA",
+    "yahoo_ticker": "MAKEINDIA.NS",
+    "amfi_code": "149786",
+    "name": "Mirae Asset Nifty India Manufacturing ETF",
+    "short_name": "MAKEINDIA",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty India Manufacturing Total Return Index"
+  },
+  {
+    "ticker": "SILVER",
+    "yahoo_ticker": "SILVER.NS",
+    "amfi_code": "149779",
+    "name": "Aditya Birla Sun Life Silver ETF",
+    "short_name": "SILVER",
+    "amc": "Aditya Birla",
+    "category": "Commodity",
+    "index_tracked": "Physical price of Silver"
+  },
+  {
+    "ticker": "MIDCAP",
+    "yahoo_ticker": "MIDCAP.NS",
+    "amfi_code": "149757",
+    "name": "Kotak Nifty Midcap 50 ETF",
+    "short_name": "MIDCAP",
+    "amc": "Kotak",
+    "category": "Equity - Midcap",
+    "index_tracked": "Nifty Midcap 50 Index"
+  },
+  {
+    "ticker": "SILVERBEES",
+    "yahoo_ticker": "SILVERBEES.NS",
+    "amfi_code": "149758",
+    "name": "Nippon India Silver ETF",
+    "short_name": "SILVERBEES",
+    "amc": "Nippon India",
+    "category": "Commodity",
+    "index_tracked": "Domestic price of Silver- based on LBMA Silver daily spot fixing price"
+  },
+  {
+    "ticker": "MOMOMENTUM",
+    "yahoo_ticker": "MOMOMENTUM.NS",
+    "amfi_code": "149801",
+    "name": "Motilal Oswal Nifty 200 Momentum 30 ETF",
+    "short_name": "MO Midcap Momentum 50",
+    "amc": "Motilal Oswal",
+    "category": "Factor / Smart Beta",
+    "index_tracked": "Nifty 200 Momentum 30 Total Return Index"
+  },
+  {
+    "ticker": "GSEC5IETF",
+    "yahoo_ticker": "GSEC5IETF.NS",
+    "amfi_code": "149928",
+    "name": "ICICI Prudential Nifty 5 yr Benchmark G-SEC ETF",
+    "short_name": "GSEC5IETF",
+    "amc": "ICICI Prudential",
+    "category": "Debt",
+    "index_tracked": "Nifty 5 yr Benchmark G-Sec Index"
+  },
+  {
+    "ticker": "MIDCAPETF",
+    "yahoo_ticker": "MIDCAPETF.NS",
+    "amfi_code": "149918",
+    "name": "Mirae Asset Nifty Midcap 150 ETF",
+    "short_name": "MO Midcap 100 ETF",
+    "amc": "Motilal Oswal",
+    "category": "Mid & Small Cap",
+    "index_tracked": "Mirae Asset Mutual Fund - Mirae Asset Nifty Midcap 150 ETF"
+  },
+  {
+    "ticker": "LOWVOL1",
+    "yahoo_ticker": "LOWVOL1.NS",
+    "amfi_code": "150000",
+    "name": "Kotak Nifty 100 Low Volatility 30 ETF",
+    "short_name": "LOWVOL1",
+    "amc": "Kotak",
+    "category": "Smart Beta - Low Volatility",
+    "index_tracked": "Kotak Nifty 100 Low Vol 30 ETF"
+  },
+  {
+    "ticker": "MOLOWVOL",
+    "yahoo_ticker": "MOLOWVOL.NS",
+    "amfi_code": "149921",
+    "name": "Motilal Oswal BSE Low Volatility ETF",
+    "short_name": "MOLOWVOL",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Midcap",
+    "index_tracked": "Nifty Midcap 100 TRI"
+  },
+  {
+    "ticker": "TNIDETF",
+    "yahoo_ticker": "TNIDETF.NS",
+    "amfi_code": "149959",
+    "name": "Tata Nifty India Digital Exchange Traded Fund",
+    "short_name": "TNIDETF",
+    "amc": "Tata",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty India Digital Index"
+  },
+  {
+    "ticker": "MOHEALTH",
+    "yahoo_ticker": "MOHEALTH.NS",
+    "amfi_code": "150445",
+    "name": "Motilal Oswal BSE Healthcare ETF",
+    "short_name": "MOHEALTH",
+    "amc": "Motilal Oswal",
+    "category": "Sectoral - Healthcare",
+    "index_tracked": "Motilal Oswal S&P BSE Healthcare ETF"
+  },
+  {
+    "ticker": "CONS",
+    "yahoo_ticker": "CONS.NS",
+    "amfi_code": "150492",
+    "name": "Kotak Nifty India Consumption ETF",
+    "short_name": "CONS",
+    "amc": "Kotak",
+    "category": "Sectoral - FMCG",
+    "index_tracked": "Kotak Nifty India Consumption ETF"
+  },
+  {
+    "ticker": "MOM30IETF",
+    "yahoo_ticker": "MOM30IETF.NS",
+    "amfi_code": "150455",
+    "name": "ICICI Prudential Nifty 200 Momentum 30 ETF",
+    "short_name": "MOM30IETF",
+    "amc": "ICICI Prudential",
+    "category": "Smart Beta - Momentum",
+    "index_tracked": "ICICI Prudential Nifty 200 Momentum 30 ETF"
+  },
+  {
+    "ticker": "HDFCNEXT50",
+    "yahoo_ticker": "HDFCNEXT50.NS",
+    "amfi_code": "150477",
+    "name": "HDFC NIFTY NEXT 50 ETF - Growth Option",
+    "short_name": "HDFCNEXT50",
+    "amc": "HDFC",
+    "category": "Equity - Broad Market",
+    "index_tracked": "HDFC NIFTY NEXT 50 ETF"
+  },
+  {
+    "ticker": "HDFCNIF100",
+    "yahoo_ticker": "HDFCNIF100.NS",
+    "amfi_code": "150476",
+    "name": "HDFC NIFTY 100 ETF - Growth Option",
+    "short_name": "HDFCNIF100",
+    "amc": "HDFC",
+    "category": "Equity - Broad Market",
+    "index_tracked": "HDFC NIFTY 100 ETF"
+  },
+  {
+    "ticker": "MNC",
+    "yahoo_ticker": "MNC.NS",
+    "amfi_code": "150531",
+    "name": "Kotak Nifty MNC ETF",
+    "short_name": "MNC",
+    "amc": "Kotak",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Kotak Nifty MNC ETF"
+  },
+  {
+    "ticker": "MOMENTUM",
+    "yahoo_ticker": "MOMENTUM.NS",
+    "amfi_code": "150498",
+    "name": "Aditya Birla Sun Life Nifty 200 Momentum 30 ETF",
+    "short_name": "HDFC Momentum 30 ETF",
+    "amc": "HDFC",
+    "category": "Factor / Smart Beta",
+    "index_tracked": "Aditya Birla Sun Life Nifty 200 Momentum 30 ETF"
+  },
+  {
+    "ticker": "NIFTYQLITY",
+    "yahoo_ticker": "NIFTYQLITY.NS",
+    "amfi_code": "150497",
+    "name": "Aditya Birla Sun Life Nifty 200 Quality 30 ETF",
+    "short_name": "ICICI Quality LowVol ETF",
+    "amc": "ICICI Prudential",
+    "category": "Factor / Smart Beta",
+    "index_tracked": "Aditya Birla Sun Life Nifty 200 Quality 30 ETF"
+  },
+  {
+    "ticker": "INFRAIETF",
+    "yahoo_ticker": "INFRAIETF.NS",
+    "amfi_code": "150526",
+    "name": "ICICI Prudential Nifty Infrastructure ETF",
+    "short_name": "INFRAIETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral - Infrastructure",
+    "index_tracked": "ICICI Prudential Nifty Infrastructure ETF"
+  },
+  {
+    "ticker": "SILVERADD",
+    "yahoo_ticker": "SILVERADD.NS",
+    "amfi_code": "150523",
+    "name": "DSP Silver ETF",
+    "short_name": "SILVERADD",
+    "amc": "DSP",
+    "category": "Commodity",
+    "index_tracked": "DSP Silver ETF"
+  },
+  {
+    "ticker": "MOQUALITY",
+    "yahoo_ticker": "MOQUALITY.NS",
+    "amfi_code": "150520",
+    "name": "Motilal Oswal BSE Quality ETF",
+    "short_name": "MOQUALITY",
+    "amc": "Motilal Oswal",
+    "category": "Smart Beta - Quality",
+    "index_tracked": "Motilal Oswal S&P BSE Quality ETF"
+  },
+  {
+    "ticker": "MOVALUE",
+    "yahoo_ticker": "MOVALUE.NS",
+    "amfi_code": "150517",
+    "name": "Motilal Oswal BSE Enhanced Value ETF",
+    "short_name": "MO Nifty 500 ETF",
+    "amc": "Motilal Oswal",
+    "category": "Factor / Smart Beta",
+    "index_tracked": "Motilal Oswal S&P BSE Enhanced Value ETF"
+  },
+  {
+    "ticker": "HDFCSILVER",
+    "yahoo_ticker": "HDFCSILVER.NS",
+    "amfi_code": "150556",
+    "name": "HDFC Silver ETF - Growth Option",
+    "short_name": "HDFCSILVER",
+    "amc": "HDFC",
+    "category": "Commodity",
+    "index_tracked": "HDFC Silver ETF"
+  },
+  {
+    "ticker": "AXISILVER",
+    "yahoo_ticker": "AXISILVER.NS",
+    "amfi_code": "150610",
+    "name": "Axis Silver ETF",
+    "short_name": "AXISILVER",
+    "amc": "Axis",
+    "category": "Commodity",
+    "index_tracked": "Axis Silver ETF"
+  },
+  {
+    "ticker": "HDFCVALUE",
+    "yahoo_ticker": "HDFCVALUE.NS",
+    "amfi_code": "150619",
+    "name": "HDFC NIFTY 50 VALUE 20 ETF - Growth Option",
+    "short_name": "HDFCVALUE",
+    "amc": "HDFC",
+    "category": "Smart Beta - Value",
+    "index_tracked": "HDFC NIFTY50 Value 20 ETF"
+  },
+  {
+    "ticker": "HDFCGROWTH",
+    "yahoo_ticker": "HDFCGROWTH.NS",
+    "amfi_code": "150621",
+    "name": "HDFC NIFTY GROWTH SECTORS 15 ETF - Growth Option",
+    "short_name": "HDFCGROWTH",
+    "amc": "HDFC",
+    "category": "Equity - Broad Market",
+    "index_tracked": "HDFC NIFTY Growth Sectors 15 ETF"
+  },
+  {
+    "ticker": "HDFCQUAL",
+    "yahoo_ticker": "HDFCQUAL.NS",
+    "amfi_code": "150620",
+    "name": "HDFC NIFTY100 QUALITY 30 ETF - Growth Option",
+    "short_name": "HDFCQUAL",
+    "amc": "HDFC",
+    "category": "Smart Beta - Quality",
+    "index_tracked": "HDFC NIFTY100 Quality 30 ETF"
+  },
+  {
+    "ticker": "HDFCLOWVOL",
+    "yahoo_ticker": "HDFCLOWVOL.NS",
+    "amfi_code": "150658",
+    "name": "HDFC NIFTY100 Low Volatility 30 ETF - Growth Option",
+    "short_name": "HDFCLOWVOL",
+    "amc": "HDFC",
+    "category": "Smart Beta - Low Volatility",
+    "index_tracked": "HDFC NIFTY100 Low Volatility 30 ETF"
+  },
+  {
+    "ticker": "HDFCMOMENT",
+    "yahoo_ticker": "HDFCMOMENT.NS",
+    "amfi_code": "150657",
+    "name": "HDFC NIFTY200 MOMENTUM 30 ETF - Growth Option",
+    "short_name": "HDFCMOMENT",
+    "amc": "HDFC",
+    "category": "Smart Beta - Momentum",
+    "index_tracked": "HDFC NIFTY200 Momentum 30 ETF"
+  },
+  {
+    "ticker": "HDFCNIFIT",
+    "yahoo_ticker": "HDFCNIFIT.NS",
+    "amfi_code": "150801",
+    "name": "HDFC NIFTY IT ETF - Growth option",
+    "short_name": "HDFCNIFIT",
+    "amc": "HDFC",
+    "category": "Sectoral - Technology",
+    "index_tracked": "HDFC NIFTY IT ETF"
+  },
+  {
+    "ticker": "HDFCPVTBAN",
+    "yahoo_ticker": "HDFCPVTBAN.NS",
+    "amfi_code": "150802",
+    "name": "HDFC NIFTY Private Bank ETF - Growth Option",
+    "short_name": "HDFCPVTBAN",
+    "amc": "HDFC",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "HDFC NIFTY Private Bank ETF"
+  },
+  {
+    "ticker": "FINIETF",
+    "yahoo_ticker": "FINIETF.NS",
+    "amfi_code": "150879",
+    "name": "ICICI Prudential Nifty Financial Services Ex-BaNk ETF",
+    "short_name": "ICICI Financial Services ETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral — Other",
+    "index_tracked": "ICICI Prudential Nifty Financial Services Ex-Bank ETF"
+  },
+  {
+    "ticker": "SILVER1",
+    "yahoo_ticker": "SILVER1.NS",
+    "amfi_code": "150948",
+    "name": "Kotak Silver ETF",
+    "short_name": "SILVER1",
+    "amc": "Kotak",
+    "category": "Commodity",
+    "index_tracked": "Kotak Silver ETF"
+  },
+  {
+    "ticker": "GSEC10IETF",
+    "yahoo_ticker": "GSEC10IETF.NS",
+    "amfi_code": "151196",
+    "name": "ICICI Prudential Nifty 10 yr Benchmark G-sec ETF",
+    "short_name": "GSEC10IETF",
+    "amc": "ICICI Prudential",
+    "category": "Debt",
+    "index_tracked": "ICICI Prudential Nifty 10 yr Benchmark G-Sec ETF"
+  },
+  {
+    "ticker": "EBBETF0433",
+    "yahoo_ticker": "EBBETF0433.NS",
+    "amfi_code": "150987",
+    "name": "BHARAT Bond ETF - April 2033",
+    "short_name": "EBBETF0433",
+    "amc": null,
+    "category": "Debt",
+    "index_tracked": "BHARAT Bond ETF-April 2033"
+  },
+  {
+    "ticker": "COMMOIETF",
+    "yahoo_ticker": "COMMOIETF.NS",
+    "amfi_code": "151207",
+    "name": "ICICI Prudential Nifty Commodities ETF",
+    "short_name": "COMMOIETF",
+    "amc": "ICICI Prudential",
+    "category": "Equity - Broad Market",
+    "index_tracked": "ICICI Prudential Nifty Commodities ETF"
+  },
+  {
+    "ticker": "BANKADD",
+    "yahoo_ticker": "BANKADD.NS",
+    "amfi_code": "151262",
+    "name": "DSP Nifty Bank ETF",
+    "short_name": "BANKADD",
+    "amc": "DSP",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "DSP Nifty Bank ETF"
+  },
+  {
+    "ticker": "LIQUID1",
+    "yahoo_ticker": "LIQUID1.NS",
+    "amfi_code": "151358",
+    "name": "Kotak Nifty 1D Rate Liquid ETF",
+    "short_name": "LIQUID1",
+    "amc": "Kotak",
+    "category": "Debt",
+    "index_tracked": "Kotak Nifty 1D Rate Liquid ETF"
+  },
+  {
+    "ticker": "HDFCSML250",
+    "yahoo_ticker": "HDFCSML250.NS",
+    "amfi_code": "151375",
+    "name": "HDFC NIFTY Smallcap 250 ETF - Growth Option",
+    "short_name": "HDFCSML250",
+    "amc": "HDFC",
+    "category": "Equity - Smallcap",
+    "index_tracked": "HDFC NIFTY Smallcap 250 ETF"
+  },
+  {
+    "ticker": "HDFCMID150",
+    "yahoo_ticker": "HDFCMID150.NS",
+    "amfi_code": "151374",
+    "name": "HDFC NIFTY Midcap 150 ETF - Growth Option",
+    "short_name": "HDFCMID150",
+    "amc": "HDFC",
+    "category": "Equity - Midcap",
+    "index_tracked": "HDFC NIFTY Midcap 150 ETF"
+  },
+  {
+    "ticker": "HDFCBSE500",
+    "yahoo_ticker": "HDFCBSE500.NS",
+    "amfi_code": "151376",
+    "name": "HDFC BSE 500 ETF - Growth Option",
+    "short_name": "HDFCBSE500",
+    "amc": "HDFC",
+    "category": "Equity - Broad Market",
+    "index_tracked": "HDFC S&P BSE 500 ETF"
+  },
+  {
+    "ticker": "GOLDETF",
+    "yahoo_ticker": "GOLDETF.NS",
+    "amfi_code": "151416",
+    "name": "Mirae Asset Gold ETF",
+    "short_name": "GOLDETF",
+    "amc": "Mirae Asset",
+    "category": "Commodity",
+    "index_tracked": "Mirae Asset Gold ETF"
+  },
+  {
+    "ticker": "ABSLLIQUID",
+    "yahoo_ticker": "ABSLLIQUID.NS",
+    "amfi_code": "151533",
+    "name": "Aditya Birla Sun Life CRISIL Liquid Overnight ETF - IDCW Daily Reinvestment with Weekly Payout",
+    "short_name": "ABSLLIQUID",
+    "amc": "Aditya Birla",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Aditya Birla Sun Life CRISIL Overnight Fund AI ETF"
+  },
+  {
+    "ticker": "PSUBNKIETF",
+    "yahoo_ticker": "PSUBNKIETF.NS",
+    "amfi_code": "151572",
+    "name": "ICICI Prudential Nifty PSU Bank ETF",
+    "short_name": "PSUBNKIETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "ICICI Prudential Nifty PSU Bank ETF"
+  },
+  {
+    "ticker": "AXSENSEX",
+    "yahoo_ticker": "AXSENSEX.NS",
+    "amfi_code": "151585",
+    "name": "Axis BSE Sensex ETF",
+    "short_name": "AXSENSEX",
+    "amc": "Axis",
+    "category": "Equity - Broad Market",
+    "index_tracked": "AXIS S&P BSE SENSEX ETF"
+  },
+  {
+    "ticker": "LOWVOL",
+    "yahoo_ticker": "LOWVOL.NS",
+    "amfi_code": "151604",
+    "name": "Mirae Asset Nifty 100 Low Volatility 30 ETF",
+    "short_name": "LOWVOL",
+    "amc": "Mirae Asset",
+    "category": "Smart Beta - Low Volatility",
+    "index_tracked": "Mirae Asset Nifty 100 Low Volatility 30 ETF"
+  },
+  {
+    "ticker": "GSEC10YEAR",
+    "yahoo_ticker": "GSEC10YEAR.NS",
+    "amfi_code": "151695",
+    "name": "Mirae Asset Nifty 8-13 yr Gsec ETF",
+    "short_name": "Nippon 10Y G-Sec ETF",
+    "amc": "Nippon India",
+    "category": "Debt / Liquid",
+    "index_tracked": "Mirae Asset Nifty 8-13 yr G-Sec ETF"
+  },
+  {
+    "ticker": "SILVERBETA",
+    "yahoo_ticker": "SILVERBETA.NS",
+    "amfi_code": "151730",
+    "name": "UTI Silver Exchange Traded Fund",
+    "short_name": "SILVERBETA",
+    "amc": "UTI",
+    "category": "Commodity",
+    "index_tracked": "UTI Silver Exchange Traded Fund (UTI Silver ETF)"
+  },
+  {
+    "ticker": "GOLDADD",
+    "yahoo_ticker": "GOLDADD.NS",
+    "amfi_code": "151737",
+    "name": "DSP Gold ETF",
+    "short_name": "GOLDADD",
+    "amc": "DSP",
+    "category": "Commodity",
+    "index_tracked": "DSP Gold ETF"
+  },
+  {
+    "ticker": "SILVERAG",
+    "yahoo_ticker": "SILVERAG.NS",
+    "amfi_code": "151779",
+    "name": "Mirae Asset Silver ETF",
+    "short_name": "SILVERAG",
+    "amc": "Mirae Asset",
+    "category": "Commodity",
+    "index_tracked": "Mirae Asset Silver ETF"
+  },
+  {
+    "ticker": "ITADD",
+    "yahoo_ticker": "ITADD.NS",
+    "amfi_code": "151820",
+    "name": "DSP Nifty IT ETF",
+    "short_name": "ITADD",
+    "amc": "DSP",
+    "category": "Sectoral - Technology",
+    "index_tracked": "DSP Nifty IT ETF"
+  },
+  {
+    "ticker": "BANKETF",
+    "yahoo_ticker": "BANKETF.NS",
+    "amfi_code": "151857",
+    "name": "Mirae Asset Nifty Bank ETF",
+    "short_name": "DSP Bank ETF",
+    "amc": "DSP",
+    "category": "Sectoral — Banking",
+    "index_tracked": "Mirae Asset Nifty Bank ETF"
+  },
+  {
+    "ticker": "LIQUID",
+    "yahoo_ticker": "LIQUID.NS",
+    "amfi_code": null,
+    "name": "Mirae Asset Nifty 1D Rate Liquid ETF",
+    "short_name": "LIQUID",
+    "amc": "Mirae Asset",
+    "category": "Debt",
+    "index_tracked": "Mirae Asset Nifty 1D Rate Liquid ETF"
+  },
+  {
+    "ticker": "PVTBANKADD",
+    "yahoo_ticker": "PVTBANKADD.NS",
+    "amfi_code": "151887",
+    "name": "DSP Nifty Private Bank ETF",
+    "short_name": "PVTBANKADD",
+    "amc": "DSP",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "DSP Nifty Private Bank ETF"
+  },
+  {
+    "ticker": "PSUBANKADD",
+    "yahoo_ticker": "PSUBANKADD.NS",
+    "amfi_code": "151888",
+    "name": "DSP Nifty PSU Bank ETF",
+    "short_name": "PSUBANKADD",
+    "amc": "DSP",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "DSP Nifty PSU Bank ETF"
+  },
+  {
+    "ticker": "SENSEXADD",
+    "yahoo_ticker": "SENSEXADD.NS",
+    "amfi_code": "151886",
+    "name": "DSP BSE Sensex ETF",
+    "short_name": "SENSEXADD",
+    "amc": "DSP",
+    "category": "Equity - Broad Market",
+    "index_tracked": "DSP S&P BSE Sensex ETF"
+  },
+  {
+    "ticker": "QUAL30IETF",
+    "yahoo_ticker": "QUAL30IETF.NS",
+    "amfi_code": "151907",
+    "name": "ICICI Prudential Nifty 200 Quality 30 ETF",
+    "short_name": "Mirae Quality 30 ETF",
+    "amc": "Mirae Asset",
+    "category": "Factor / Smart Beta",
+    "index_tracked": "ICICI Prudential Nifty 200 Quality 30 ETF"
+  },
+  {
+    "ticker": "HDFCLIQUID",
+    "yahoo_ticker": "HDFCLIQUID.NS",
+    "amfi_code": "153403",
+    "name": "HDFC NIFTY 1D RATE LIQUID ETF GROWTH",
+    "short_name": "HDFC Liquid ETF",
+    "amc": "HDFC",
+    "category": "Debt / Liquid",
+    "index_tracked": "HDFC Nifty 1D Rate Liquid ETF"
+  },
+  {
+    "ticker": "MIDCAPBETA",
+    "yahoo_ticker": "MIDCAPBETA.NS",
+    "amfi_code": "152050",
+    "name": "UTI Nifty Midcap 150 Exchange Traded Fund",
+    "short_name": "MIDCAPBETA",
+    "amc": "UTI",
+    "category": "Equity - Midcap",
+    "index_tracked": "UTI Nifty Midcap 150 Exchange Traded Fund (ETF)"
+  },
+  {
+    "ticker": "SENSEXETF",
+    "yahoo_ticker": "SENSEXETF.NS",
+    "amfi_code": "152097",
+    "name": "Mirae Asset BSE Sensex ETF",
+    "short_name": "SENSEXETF",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Mirae Asset S&P BSE Sensex ETF"
+  },
+  {
+    "ticker": "MONIFTY500",
+    "yahoo_ticker": "MONIFTY500.NS",
+    "amfi_code": "152106",
+    "name": "Motilal Oswal Nifty 500 ETF",
+    "short_name": "MONIFTY500",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Motilal Oswal Nifty 500 ETF"
+  },
+  {
+    "ticker": "ITETF",
+    "yahoo_ticker": "ITETF.NS",
+    "amfi_code": "152155",
+    "name": "Mirae Asset Nifty IT ETF",
+    "short_name": "ITETF",
+    "amc": "Mirae Asset",
+    "category": "Sectoral - Technology",
+    "index_tracked": "Mirae Asset Nifty IT ETF"
+  },
+  {
+    "ticker": "ALPHAETF",
+    "yahoo_ticker": "ALPHAETF.NS",
+    "amfi_code": "152134",
+    "name": "Mirae Asset Nifty 200 Alpha 30 ETF",
+    "short_name": "Nippon Alpha LowVol ETF",
+    "amc": "Nippon India",
+    "category": "Factor / Smart Beta",
+    "index_tracked": "Mirae Asset Nifty 200 Alpha 30 ETF"
+  },
+  {
+    "ticker": "LIQUIDSBI",
+    "yahoo_ticker": "LIQUIDSBI.NS",
+    "amfi_code": null,
+    "name": "SBI NIFTY 1D Rate ETF",
+    "short_name": "LIQUIDSBI",
+    "amc": "SBI",
+    "category": "Equity - Broad Market",
+    "index_tracked": "SBI NIFTY 1D Rate ETF"
+  },
+  {
+    "ticker": "EGOLD",
+    "yahoo_ticker": "EGOLD.NS",
+    "amfi_code": "152193",
+    "name": "Edelweiss Gold ETF",
+    "short_name": "EGOLD",
+    "amc": "Edelweiss",
+    "category": "Commodity",
+    "index_tracked": "Edelweiss Gold ETF"
+  },
+  {
+    "ticker": "ESILVER",
+    "yahoo_ticker": "ESILVER.NS",
+    "amfi_code": "152212",
+    "name": "Edelweiss Silver ETF",
+    "short_name": "ESILVER",
+    "amc": "Edelweiss",
+    "category": "Commodity",
+    "index_tracked": "Edelweiss Silver ETF"
+  },
+  {
+    "ticker": "BBNPPGOLD",
+    "yahoo_ticker": "BBNPPGOLD.NS",
+    "amfi_code": "152231",
+    "name": "Baroda BNP Paribas Gold ETF",
+    "short_name": "BBNPPGOLD",
+    "amc": "Baroda BNP Paribas",
+    "category": "Commodity",
+    "index_tracked": "Baroda BNP Paribas Gold ETF"
+  },
+  {
+    "ticker": "TATSILV",
+    "yahoo_ticker": "TATSILV.NS",
+    "amfi_code": "152285",
+    "name": "Tata Silver Exchange Traded Fund",
+    "short_name": "TATSILV",
+    "amc": "Tata",
+    "category": "Commodity",
+    "index_tracked": "Tata Silver Exchange Traded Fund"
+  },
+  {
+    "ticker": "TATAGOLD",
+    "yahoo_ticker": "TATGOLD.NS",
+    "amfi_code": "152284",
+    "name": "Tata Gold Exchange Traded Fund",
+    "short_name": "Tata Gold ETF",
+    "amc": "Tata",
+    "category": "Gold & Silver",
+    "index_tracked": "Tata Gold Exchange Traded Fund"
+  },
+  {
+    "ticker": "LIQUIDCASE",
+    "yahoo_ticker": "LIQUIDCASE.NS",
+    "amfi_code": "152327",
+    "name": "Zerodha Nifty 1D Rate Liquid ETF - Growth Option",
+    "short_name": "Kotak SDL ETF",
+    "amc": "Kotak",
+    "category": "Debt / Liquid",
+    "index_tracked": "Zerodha Nifty 1D Rate Liquid ETF"
+  },
+  {
+    "ticker": "NIFTYBETF",
+    "yahoo_ticker": "NIFTYBETF.NS",
+    "amfi_code": "152356",
+    "name": "Bajaj Finserv Nifty 50 ETF",
+    "short_name": "NIFTYBETF",
+    "amc": "Bajaj Finserv",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Bajaj Finserv Nifty 50 ETF"
+  },
+  {
+    "ticker": "BANKBETF",
+    "yahoo_ticker": "BANKBETF.NS",
+    "amfi_code": "152357",
+    "name": "Bajaj Finserv Nifty Bank ETF",
+    "short_name": "BANKBETF",
+    "amc": "Bajaj Finserv",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Bajaj Finserv Nifty Bank ETF"
+  },
+  {
+    "ticker": "ITBETA",
+    "yahoo_ticker": "ITBETA.NS",
+    "amfi_code": "152355",
+    "name": "UTI Nifty IT ETF",
+    "short_name": "ITBETA",
+    "amc": "UTI",
+    "category": "Sectoral - Technology",
+    "index_tracked": "UTI Nifty IT ETF"
+  },
+  {
+    "ticker": "GILT10BETA",
+    "yahoo_ticker": "GILT10BETA.NS",
+    "amfi_code": "152369",
+    "name": "UTI Nifty 10 yr Benchmark G-Sec ETF",
+    "short_name": "GILT10BETA",
+    "amc": "UTI",
+    "category": "Debt",
+    "index_tracked": "UTI Nifty 10 yr Benchmark G-Sec ETF"
+  },
+  {
+    "ticker": "GILT5BETA",
+    "yahoo_ticker": "GILT5BETA.NS",
+    "amfi_code": "152368",
+    "name": "UTI Nifty 5 yr Benchmark G-Sec ETF",
+    "short_name": "GILT5BETA",
+    "amc": "UTI",
+    "category": "Debt",
+    "index_tracked": "UTI Nifty 5 yr Benchmark G-Sec ETF"
+  },
+  {
+    "ticker": "HEALTHADD",
+    "yahoo_ticker": "HEALTHADD.NS",
+    "amfi_code": "152306",
+    "name": "DSP Nifty Healthcare ETF",
+    "short_name": "HEALTHADD",
+    "amc": "DSP",
+    "category": "Sectoral - Healthcare",
+    "index_tracked": "DSP Nifty Healthcare ETF"
+  },
+  {
+    "ticker": "HDFCPSUBK",
+    "yahoo_ticker": "HDFCPSUBK.NS",
+    "amfi_code": "152350",
+    "name": "HDFC NIFTY PSU BANK ETF",
+    "short_name": "HDFCPSUBK",
+    "amc": "HDFC",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "HDFC NIFTY PSU BANK ETF"
+  },
+  {
+    "ticker": "LICNMID100",
+    "yahoo_ticker": "LICNMID100.NS",
+    "amfi_code": "152404",
+    "name": "LIC MF Nifty Midcap 100 ETF",
+    "short_name": "LICNMID100",
+    "amc": null,
+    "category": "Equity - Midcap",
+    "index_tracked": "LIC MF Nifty Midcap 100 ETF"
+  },
+  {
+    "ticker": "SMALLCAP",
+    "yahoo_ticker": "SMALLCAP.NS",
+    "amfi_code": "152455",
+    "name": "Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF",
+    "short_name": "SBI Smallcap 250",
+    "amc": "SBI",
+    "category": "Mid & Small Cap",
+    "index_tracked": "Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF"
+  },
+  {
+    "ticker": "GOLDCASE",
+    "yahoo_ticker": "GOLDCASE.NS",
+    "amfi_code": "152476",
+    "name": "Zerodha Gold ETF",
+    "short_name": "GOLDCASE",
+    "amc": "Zerodha",
+    "category": "Commodity",
+    "index_tracked": "Zerodha Gold ETF"
+  },
+  {
+    "ticker": "MOREALTY",
+    "yahoo_ticker": "MOREALTY.NS",
+    "amfi_code": "152541",
+    "name": "Motilal Oswal Nifty Realty ETF",
+    "short_name": "MOREALTY",
+    "amc": "Motilal Oswal",
+    "category": "Sectoral - Realty",
+    "index_tracked": "Motilal Oswal Nifty Realty ETF"
+  },
+  {
+    "ticker": "MOSMALL250",
+    "yahoo_ticker": "MOSMALL250.NS",
+    "amfi_code": "152546",
+    "name": "Motilal Oswal Nifty Smallcap 250 ETF",
+    "short_name": "MOSMALL250",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Smallcap",
+    "index_tracked": "Motilal Oswal Nifty Smallcap 250 ETF"
+  },
+  {
+    "ticker": "LIQUIDADD",
+    "yahoo_ticker": "LIQUIDADD.NS",
+    "amfi_code": "152555",
+    "name": "DSP BSE Liquid Rate ETF",
+    "short_name": "LIQUIDADD",
+    "amc": "DSP",
+    "category": "Debt",
+    "index_tracked": "DSP S&P BSE Liquid Rate ETF"
+  },
+  {
+    "ticker": "ABSLPSE",
+    "yahoo_ticker": "ABSLPSE.NS",
+    "amfi_code": "152620",
+    "name": "Aditya Birla Sun Life Nifty PSE ETF",
+    "short_name": "ABSLPSE",
+    "amc": "Aditya Birla",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Aditya Birla Sun Life Nifty PSE ETF"
+  },
+  {
+    "ticker": "MIDSMALL",
+    "yahoo_ticker": "MIDSMALL.NS",
+    "amfi_code": "152634",
+    "name": "Mirae Asset Nifty MidSmallcap400 Momentum Quality 100 ETF",
+    "short_name": "Kotak Midsmall 400",
+    "amc": "Kotak",
+    "category": "Mid & Small Cap",
+    "index_tracked": "Mirae Asset Nifty MidSmallcap400 Momentum Quality 100 ETF"
+  },
+  {
+    "ticker": "LIQUIDBETF",
+    "yahoo_ticker": "LIQUIDBETF.NS",
+    "amfi_code": "152638",
+    "name": "Bajaj Finserv Nifty 1D Rate Liquid ETF",
+    "short_name": "LIQUIDBETF",
+    "amc": "Bajaj Finserv",
+    "category": "Debt",
+    "index_tracked": "Bajaj Finserv Nifty 1D Rate Liquid ETF"
+  },
+  {
+    "ticker": "TOP100CASE",
+    "yahoo_ticker": "TOP100CASE.NS",
+    "amfi_code": "152667",
+    "name": "Zerodha Nifty 100 ETF",
+    "short_name": "TOP100CASE",
+    "amc": "Zerodha",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Zerodha Nifty 100 ETF"
+  },
+  {
+    "ticker": "MID150CASE",
+    "yahoo_ticker": "MID150CASE.NS",
+    "amfi_code": "152668",
+    "name": "Zerodha Nifty Midcap 150 ETF",
+    "short_name": "MID150CASE",
+    "amc": "Zerodha",
+    "category": "Equity - Midcap",
+    "index_tracked": "Zerodha Nifty Midcap 150 ETF"
+  },
+  {
+    "ticker": "BBNPNBETF",
+    "yahoo_ticker": "BBNPNBETF.NS",
+    "amfi_code": "152683",
+    "name": "Baroda BNP Paribas Nifty Bank ETF",
+    "short_name": "BBNPNBETF",
+    "amc": "Baroda BNP Paribas",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Baroda BNP Paribas NIFTY Bank ETF"
+  },
+  {
+    "ticker": "SBISILVER",
+    "yahoo_ticker": "SBISILVER.NS",
+    "amfi_code": "152725",
+    "name": "SBI Silver ETF",
+    "short_name": "SBISILVER",
+    "amc": "SBI",
+    "category": "Commodity",
+    "index_tracked": "SBI SILVER ETF"
+  },
+  {
+    "ticker": "LIQUIDSHRI",
+    "yahoo_ticker": "LIQUIDSHRI.NS",
+    "amfi_code": "152741",
+    "name": "Shriram Nifty 1D Rate Liquid ETF - Growth",
+    "short_name": "LIQUIDSHRI",
+    "amc": null,
+    "category": "Debt",
+    "index_tracked": "SHRIRAM NIFTY 1D RATE LIQUID ETF"
+  },
+  {
+    "ticker": "ABGSEC",
+    "yahoo_ticker": "ABGSEC.NS",
+    "amfi_code": "152732",
+    "name": "ADITYA BIRLA SUN LIFE CRISIL BROAD BASED GILT ETF",
+    "short_name": "ABGSEC",
+    "amc": "Aditya Birla",
+    "category": "Debt",
+    "index_tracked": "Aditya Birla Sun Life CRISIL Broad Based Gilt ETF"
+  },
+  {
+    "ticker": "EVINDIA",
+    "yahoo_ticker": "EVINDIA.NS",
+    "amfi_code": "152715",
+    "name": "Mirae Asset Nifty EV and New Age Automotive ETF",
+    "short_name": "EVINDIA",
+    "amc": "Mirae Asset",
+    "category": "Sectoral - Auto",
+    "index_tracked": "Nifty EV and New Age Automotive Total Return Index"
+  },
+  {
+    "ticker": "SBINEQWETF",
+    "yahoo_ticker": "SBINEQWETF.NS",
+    "amfi_code": "152749",
+    "name": "SBI Nifty50 Equal Weight ETF",
+    "short_name": "SBINEQWETF",
+    "amc": "SBI",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty50 Equal Weight"
+  },
+  {
+    "ticker": "OILIETF",
+    "yahoo_ticker": "OILIETF.NS",
+    "amfi_code": "152748",
+    "name": "ICICI Prudential Nifty Oil & Gas ETF",
+    "short_name": "OILIETF",
+    "amc": "ICICI Prudential",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Oil & Gas Index"
+  },
+  {
+    "ticker": "GROWWEV",
+    "yahoo_ticker": "GROWWEV.NS",
+    "amfi_code": "152764",
+    "name": "GROWW NIFTY EV & NEW AGE AUTOMOTIVE ETF",
+    "short_name": "GROWWEV",
+    "amc": "Groww",
+    "category": "Sectoral - Auto",
+    "index_tracked": "Nifty EV and New Age Automotive Index"
+  },
+  {
+    "ticker": "GSEC10ABSL",
+    "yahoo_ticker": "GSEC10ABSL.NS",
+    "amfi_code": "152802",
+    "name": "Aditya Birla Sun Life Crisil 10 Year Gilt ETF",
+    "short_name": "GSEC10ABSL",
+    "amc": "Aditya Birla",
+    "category": "Debt",
+    "index_tracked": "CRISIL 10 Year Gilt ETF"
+  },
+  {
+    "ticker": "METALIETF",
+    "yahoo_ticker": "METALIETF.NS",
+    "amfi_code": "152769",
+    "name": "ICICI Prudential Nifty Metal ETF",
+    "short_name": "METALIETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral - Metals",
+    "index_tracked": "Nifty Metal Index"
+  },
+  {
+    "ticker": "MODEFENCE",
+    "yahoo_ticker": "MODEFENCE.NS",
+    "amfi_code": "152846",
+    "name": "Motilal Oswal Nifty India Defence ETF",
+    "short_name": "MODEFENCE",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty India Defence Total Return Index"
+  },
+  {
+    "ticker": "MULTICAP",
+    "yahoo_ticker": "MULTICAP.NS",
+    "amfi_code": "152811",
+    "name": "Mirae Asset Nifty500 Multicap 50:25:25 ETF",
+    "short_name": "MULTICAP",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty500 Multicap 50:25:25 Index"
+  },
+  {
+    "ticker": "TOP10ADD",
+    "yahoo_ticker": "TOP10ADD.NS",
+    "amfi_code": "152812",
+    "name": "DSP Nifty Top 10 Equal Weight ETF",
+    "short_name": "TOP10ADD",
+    "amc": "DSP",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Top 10 Equal Weight Index"
+  },
+  {
+    "ticker": "EBANKNIFTY",
+    "yahoo_ticker": "EBANKNIFTY.NS",
+    "amfi_code": "152857",
+    "name": "Edelweiss Nifty Bank ETF - Growth",
+    "short_name": "EBANKNIFTY",
+    "amc": "Edelweiss",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Edelweiss Nifty Bank ETF"
+  },
+  {
+    "ticker": "GROWWLIQID",
+    "yahoo_ticker": "GROWWLIQID.NS",
+    "amfi_code": "152891",
+    "name": "Groww Nifty 1D Rate Liquid ETF",
+    "short_name": "GROWWLIQID",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 1D Rate Index"
+  },
+  {
+    "ticker": "MOMENTUM50",
+    "yahoo_ticker": "MOMENTUM50.NS",
+    "amfi_code": "152874",
+    "name": "Motilal Oswal Nifty 500 Momentum 50 ETF",
+    "short_name": "MOMENTUM50",
+    "amc": "Motilal Oswal",
+    "category": "Smart Beta - Momentum",
+    "index_tracked": "Nifty 500 Momentum 50 Total Return Index"
+  },
+  {
+    "ticker": "BANKPSU",
+    "yahoo_ticker": "BANKPSU.NS",
+    "amfi_code": "152929",
+    "name": "Mirae Asset Nifty PSU Bank ETF",
+    "short_name": "BANKPSU",
+    "amc": "Mirae Asset",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty PSU Bank Total Return Index"
+  },
+  {
+    "ticker": "METAL",
+    "yahoo_ticker": "METAL.NS",
+    "amfi_code": "152924",
+    "name": "Mirae Asset Nifty Metal ETF",
+    "short_name": "METAL",
+    "amc": "Mirae Asset",
+    "category": "Sectoral - Metals",
+    "index_tracked": "Nifty Metal Total Return Index"
+  },
+  {
+    "ticker": "GROWWDEFNC",
+    "yahoo_ticker": "GROWWDEFNC.NS",
+    "amfi_code": "152845",
+    "name": "Groww Nifty India Defence ETF",
+    "short_name": "GROWWDEFNC",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty India Defence Index- Total Return Index"
+  },
+  {
+    "ticker": "VAL30IETF",
+    "yahoo_ticker": "VAL30IETF.NS",
+    "amfi_code": "152932",
+    "name": "ICICI Prudential Nifty200 Value 30 ETF",
+    "short_name": "VAL30IETF",
+    "amc": "ICICI Prudential",
+    "category": "Smart Beta - Value",
+    "index_tracked": "Nifty200 Value 30 Index"
+  },
+  {
+    "ticker": "GROWWGOLD",
+    "yahoo_ticker": "GROWWGOLD.NS",
+    "amfi_code": "152957",
+    "name": "Groww Gold ETF",
+    "short_name": "GROWWGOLD",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Commodity"
+  },
+  {
+    "ticker": "EMULTIMQ",
+    "yahoo_ticker": "EMULTIMQ.NS",
+    "amfi_code": "152981",
+    "name": "Edelweiss Nifty500 Multicap Momentum Quality 50 ETF - Growth",
+    "short_name": "EMULTIMQ",
+    "amc": "Edelweiss",
+    "category": "Smart Beta - Momentum",
+    "index_tracked": "Nifty500 Multicap Momentum Quality 50 Total Return Index"
+  },
+  {
+    "ticker": "LIQUIDPLUS",
+    "yahoo_ticker": "LIQUIDPLUS.NS",
+    "amfi_code": "153045",
+    "name": "Mirae Asset Nifty 1D Rate Liquid ETF - Growth",
+    "short_name": "LIQUIDPLUS",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 1D Rate Index"
+  },
+  {
+    "ticker": "CONSUMER",
+    "yahoo_ticker": "CONSUMER.NS",
+    "amfi_code": "153191",
+    "name": "Mirae Asset Nifty India New Age Consumption ETF",
+    "short_name": "CONSUMER",
+    "amc": "Mirae Asset",
+    "category": "Sectoral - FMCG",
+    "index_tracked": "Nifty India New AgeConsumption"
+  },
+  {
+    "ticker": "ECAPINSURE",
+    "yahoo_ticker": "ECAPINSURE.NS",
+    "amfi_code": "153180",
+    "name": "Edelweiss BSE Capital Markets & Insurance  ETF - Growth",
+    "short_name": "ECAPINSURE",
+    "amc": "Edelweiss",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE Capital Markets & Insurance Total Return Index"
+  },
+  {
+    "ticker": "NEXT30ADD",
+    "yahoo_ticker": "NEXT30ADD.NS",
+    "amfi_code": "153228",
+    "name": "DSP BSE SENSEX Next 30 ETF",
+    "short_name": "NEXT30ADD",
+    "amc": "DSP",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE SENSEX Next 30 Index"
+  },
+  {
+    "ticker": "GROWWRAIL",
+    "yahoo_ticker": "GROWWRAIL.NS",
+    "amfi_code": "153229",
+    "name": "Groww Nifty India Railways PSU ETF",
+    "short_name": "GROWWRAIL",
+    "amc": "Groww",
+    "category": "Thematic - PSU",
+    "index_tracked": "Nifty India Railways PSU Index"
+  },
+  {
+    "ticker": "UNIONGOLD",
+    "yahoo_ticker": "UNIONGOLD.NS",
+    "amfi_code": "153337",
+    "name": "Union Gold ETF",
+    "short_name": "UNIONGOLD",
+    "amc": null,
+    "category": "Commodity",
+    "index_tracked": "Commodity Gold"
+  },
+  {
+    "ticker": "MSCIINDIA",
+    "yahoo_ticker": "MSCIINDIA.NS",
+    "amfi_code": "153314",
+    "name": "Kotak MSCI India ETF",
+    "short_name": "MSCIINDIA",
+    "amc": "Kotak",
+    "category": "Equity - Broad Market",
+    "index_tracked": "MSCI India Index"
+  },
+  {
+    "ticker": "GROWWN200",
+    "yahoo_ticker": "GROWWN200.NS",
+    "amfi_code": "153329",
+    "name": "Groww Nifty 200 ETF",
+    "short_name": "GROWWN200",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 200 Index- Total Return Index"
+  },
+  {
+    "ticker": "NIFTY100EW",
+    "yahoo_ticker": "NIFTY100EW.NS",
+    "amfi_code": "153315",
+    "name": "Kotak Nifty 100 Equal Weight ETF",
+    "short_name": "NIFTY100EW",
+    "amc": "Kotak",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 100 Equal Weight Index"
+  },
+  {
+    "ticker": "AONETOTAL",
+    "yahoo_ticker": "AONETOTAL.NS",
+    "amfi_code": "153332",
+    "name": "ANGEL ONE NIFTY TOTAL MARKET ETF",
+    "short_name": "AONETOTAL",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Total Market Index"
+  },
+  {
+    "ticker": "MOCAPITAL",
+    "yahoo_ticker": "MOCAPITAL.NS",
+    "amfi_code": "153406",
+    "name": "Motilal Oswal Nifty Capital Market ETF",
+    "short_name": "MOCAPITAL",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Capital Market Total Return Index"
+  },
+  {
+    "ticker": "GOLD360",
+    "yahoo_ticker": "GOLD360.NS",
+    "amfi_code": "153357",
+    "name": "360 ONE Gold ETF",
+    "short_name": "GOLD360",
+    "amc": "360 One",
+    "category": "Commodity",
+    "index_tracked": "Commodity-Gold"
+  },
+  {
+    "ticker": "SELECTIPO",
+    "yahoo_ticker": "SELECTIPO.NS",
+    "amfi_code": "153384",
+    "name": "Mirae Asset BSE Select IPO ETF",
+    "short_name": "SELECTIPO",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE Select IPO Index"
+  },
+  {
+    "ticker": "EQUAL200",
+    "yahoo_ticker": "EQUAL200.NS",
+    "amfi_code": "153379",
+    "name": "Mirae Asset BSE 200 Equal Weight ETF",
+    "short_name": "EQUAL200",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE 200 Equal Weight"
+  },
+  {
+    "ticker": "CASHIETF",
+    "yahoo_ticker": "CASHIETF.NS",
+    "amfi_code": "153378",
+    "name": "ICICI Prudential BSE Liquid Rate ETF - Growth",
+    "short_name": "CASHIETF",
+    "amc": "ICICI Prudential",
+    "category": "Debt",
+    "index_tracked": "BSE Liquid Rate Index"
+  },
+  {
+    "ticker": "AXISVALUE",
+    "yahoo_ticker": "AXISVALUE.NS",
+    "amfi_code": "153414",
+    "name": "Axis Nifty500 Value 50 ETF",
+    "short_name": "AXISVALUE",
+    "amc": "Axis",
+    "category": "Smart Beta - Value",
+    "index_tracked": "Nifty500 Value 50 TRI"
+  },
+  {
+    "ticker": "SILVERCASE",
+    "yahoo_ticker": "SILVERCASE.NS",
+    "amfi_code": "153413",
+    "name": "Zerodha Silver ETF",
+    "short_name": "SILVERCASE",
+    "amc": "Zerodha",
+    "category": "Commodity",
+    "index_tracked": "Commodity-Silver"
+  },
+  {
+    "ticker": "SBIBPB",
+    "yahoo_ticker": "SBIBPB.NS",
+    "amfi_code": "153435",
+    "name": "SBI BSE PSU BANK ETF",
+    "short_name": "SBIBPB",
+    "amc": "SBI",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "BSE PSU Bank Index TRI"
+  },
+  {
+    "ticker": "MID150",
+    "yahoo_ticker": "MID150.NS",
+    "amfi_code": "153398",
+    "name": "Kotak Nifty Midcap 150 ETF",
+    "short_name": "MID150",
+    "amc": "Kotak",
+    "category": "Equity - Midcap",
+    "index_tracked": "Nifty Midcap 150 Index"
+  },
+  {
+    "ticker": "AONELIQUID",
+    "yahoo_ticker": "AONELIQUID.NS",
+    "amfi_code": "153451",
+    "name": "ANGEL ONE NIFTY 1D RATE LIQUID ETF - GROWTH",
+    "short_name": "AONELIQUID",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 1D Rate Index"
+  },
+  {
+    "ticker": "SILVER360",
+    "yahoo_ticker": "SILVER360.NS",
+    "amfi_code": "153415",
+    "name": "360 ONE Silver ETF",
+    "short_name": "SILVER360",
+    "amc": "360 One",
+    "category": "Commodity",
+    "index_tracked": "Commodity-Silver"
+  },
+  {
+    "ticker": "EVIETF",
+    "yahoo_ticker": "EVIETF.NS",
+    "amfi_code": "153397",
+    "name": "ICICI Prudential Nifty EV & New Age Automotive ETF",
+    "short_name": "EVIETF",
+    "amc": "ICICI Prudential",
+    "category": "Sectoral - Auto",
+    "index_tracked": "Nifty EV & New Age Automotive ETF"
+  },
+  {
+    "ticker": "GROWWMOM50",
+    "yahoo_ticker": "GROWWMOM50.NS",
+    "amfi_code": "153452",
+    "name": "Groww Nifty 500 Momentum 50 ETF",
+    "short_name": "GROWWMOM50",
+    "amc": "Groww",
+    "category": "Smart Beta - Momentum",
+    "index_tracked": "Nifty 500 Momentum 50 Index- Total Return Index"
+  },
+  {
+    "ticker": "MON50EQUAL",
+    "yahoo_ticker": "MON50EQUAL.NS",
+    "amfi_code": "153532",
+    "name": "MOTILAL OSWAL NIFTY 50 EQUAL WEIGHT ETF",
+    "short_name": "MON50EQUAL",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50 Equal Weight Total Return Index"
+  },
+  {
+    "ticker": "MONEXT50",
+    "yahoo_ticker": "MONEXT50.NS",
+    "amfi_code": "153535",
+    "name": "MOTILAL OSWAL NIFTY NEXT 50 ETF",
+    "short_name": "MONEXT50",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Next 50 Total Return Index"
+  },
+  {
+    "ticker": "EQUAL50",
+    "yahoo_ticker": "EQUAL50.NS",
+    "amfi_code": "153519",
+    "name": "Mirae Asset Nifty 50 Equal Weight ETF",
+    "short_name": "EQUAL50",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty50 Equal Weight"
+  },
+  {
+    "ticker": "MOINFRA",
+    "yahoo_ticker": "MOINFRA.NS",
+    "amfi_code": "153564",
+    "name": "Motilal Oswal BSE India Infrastructure ETF",
+    "short_name": "MOINFRA",
+    "amc": "Motilal Oswal",
+    "category": "Sectoral - Infrastructure",
+    "index_tracked": "BSE India Infrastructure Total Return Index"
+  },
+  {
+    "ticker": "GROWWSLVR",
+    "yahoo_ticker": "GROWWSLVR.NS",
+    "amfi_code": "153524",
+    "name": "Groww Silver ETF",
+    "short_name": "GROWWSLVR",
+    "amc": "Groww",
+    "category": "Commodity",
+    "index_tracked": "Commodity-Silver"
+  },
+  {
+    "ticker": "AONENIFTY",
+    "yahoo_ticker": "AONENIFTY.NS",
+    "amfi_code": "153531",
+    "name": "ANGEL ONE NIFTY 50 ETF",
+    "short_name": "AONENIFTY",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50 Index"
+  },
+  {
+    "ticker": "MOMGF",
+    "yahoo_ticker": "MOMGF.NS",
+    "amfi_code": "153572",
+    "name": "Motilal Oswal Nifty India Manufacturing ETF",
+    "short_name": "MOMGF",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty India Manufacturing Total Return Index"
+  },
+  {
+    "ticker": "MOPSE",
+    "yahoo_ticker": "MOPSE.NS",
+    "amfi_code": "153608",
+    "name": "Motilal Oswal Nifty PSE ETF",
+    "short_name": "MOPSE",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty PSE Total Return Index"
+  },
+  {
+    "ticker": "MOTOUR",
+    "yahoo_ticker": "MOTOUR.NS",
+    "amfi_code": "153618",
+    "name": "Motilal Oswal Nifty India Tourism ETF",
+    "short_name": "MOTOUR",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty India Tourism Total Return Index"
+  },
+  {
+    "ticker": "SNXT30BEES",
+    "yahoo_ticker": "SNXT30BEES.NS",
+    "amfi_code": "153569",
+    "name": "Nippon India BSE Sensex Next 30 ETF",
+    "short_name": "SNXT30BEES",
+    "amc": "Nippon India",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE Sensex Next 30 Index"
+  },
+  {
+    "ticker": "GROWWLOVOL",
+    "yahoo_ticker": "GROWWLOVOL.NS",
+    "amfi_code": "153583",
+    "name": "Groww Nifty 500 Low Volatility 50 ETF",
+    "short_name": "GROWWLOVOL",
+    "amc": "Groww",
+    "category": "Smart Beta - Low Volatility",
+    "index_tracked": "Nifty 500 Low Volatility 50 Index   TRI"
+  },
+  {
+    "ticker": "TOP15IETF",
+    "yahoo_ticker": "TOP15IETF.NS",
+    "amfi_code": "153617",
+    "name": "ICICI Prudential Nifty Top 15 Equal Weight ETF",
+    "short_name": "TOP15IETF",
+    "amc": "ICICI Prudential",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Top 15 Equal Weight Index"
+  },
+  {
+    "ticker": "MOMIDMTM",
+    "yahoo_ticker": "MOMIDMTM.NS",
+    "amfi_code": "153694",
+    "name": "Motilal Oswal Nifty Midcap150 Momentum 50 ETF",
+    "short_name": "MOMIDMTM",
+    "amc": "Motilal Oswal",
+    "category": "Smart Beta - Momentum",
+    "index_tracked": "Nifty Midcap 150 Momentum 50 Total Return Index"
+  },
+  {
+    "ticker": "GROWWNET",
+    "yahoo_ticker": "GROWWNET.NS",
+    "amfi_code": "153625",
+    "name": "Groww Nifty India Internet ETF",
+    "short_name": "GROWWNET",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Index"
+  },
+  {
+    "ticker": "INTERNET",
+    "yahoo_ticker": "INTERNET.NS",
+    "amfi_code": "153642",
+    "name": "Mirae Asset Nifty India Internet ETF",
+    "short_name": "INTERNET",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Equity Index"
+  },
+  {
+    "ticker": "MOALPHA50",
+    "yahoo_ticker": "MOALPHA50.NS",
+    "amfi_code": "153724",
+    "name": "Motilal Oswal Nifty Alpha 50 ETF",
+    "short_name": "MOALPHA50",
+    "amc": "Motilal Oswal",
+    "category": "Smart Beta - Alpha",
+    "index_tracked": "Nifty Alpha 50 Total Return Index"
+  },
+  {
+    "ticker": "QUALITY30",
+    "yahoo_ticker": "QUALITY30.NS",
+    "amfi_code": "153657",
+    "name": "Kotak Nifty200 Quality 30 ETF",
+    "short_name": "QUALITY30",
+    "amc": "Kotak",
+    "category": "Smart Beta - Quality",
+    "index_tracked": "Nifty200 Quality 30 Index"
+  },
+  {
+    "ticker": "GROWWNIFTY",
+    "yahoo_ticker": "GROWWNIFTY.NS",
+    "amfi_code": "153699",
+    "name": "Groww Nifty 50 ETF",
+    "short_name": "GROWWNIFTY",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50 Index - TRI"
+  },
+  {
+    "ticker": "LIQGRWBEES",
+    "yahoo_ticker": "LIQGRWBEES.NS",
+    "amfi_code": "153725",
+    "name": "Nippon India Nifty 1D Rate Liquid ETF-Growth",
+    "short_name": "LIQGRWBEES",
+    "amc": "Nippon India",
+    "category": "Debt",
+    "index_tracked": "Liquid"
+  },
+  {
+    "ticker": "MOGOLD",
+    "yahoo_ticker": "MOGOLD.NS",
+    "amfi_code": "153780",
+    "name": "Motilal Oswal Gold ETF",
+    "short_name": "MOGOLD",
+    "amc": "Motilal Oswal",
+    "category": "Commodity",
+    "index_tracked": "Domestic Price of Physical Gold"
+  },
+  {
+    "ticker": "GROWWPOWER",
+    "yahoo_ticker": "GROWWPOWER.NS",
+    "amfi_code": "153744",
+    "name": "Groww BSE Power ETF",
+    "short_name": "GROWWPOWER",
+    "amc": "Groww",
+    "category": "Sectoral - Energy",
+    "index_tracked": "BSE Power Index - TRI"
+  },
+  {
+    "ticker": "SBILIQETF",
+    "yahoo_ticker": "SBILIQETF.NS",
+    "amfi_code": "153796",
+    "name": "SBI Nifty 1D Rate Liquid ETF - Growth",
+    "short_name": "SBILIQETF",
+    "amc": "SBI",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 1D Rate Index"
+  },
+  {
+    "ticker": "MOSILVER",
+    "yahoo_ticker": "MOSILVER.NS",
+    "amfi_code": "153820",
+    "name": "Motilal Oswal Silver ETF",
+    "short_name": "MOSILVER",
+    "amc": "Motilal Oswal",
+    "category": "Commodity",
+    "index_tracked": "Domestic Price of Physical Silver"
+  },
+  {
+    "ticker": "LTGILTCASE",
+    "yahoo_ticker": "LTGILTCASE.NS",
+    "amfi_code": "153811",
+    "name": "Zerodha Nifty 8-13 Yr G-Sec ETF",
+    "short_name": "LTGILTCASE",
+    "amc": "Zerodha",
+    "category": "Debt",
+    "index_tracked": "Nifty 8-13 Yr G-Sec Index"
+  },
+  {
+    "ticker": "GROWWNXT50",
+    "yahoo_ticker": "GROWWNXT50.NS",
+    "amfi_code": "153785",
+    "name": "Groww Nifty Next 50 ETF",
+    "short_name": "GROWWNXT50",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Index"
+  },
+  {
+    "ticker": "MANUFGBEES",
+    "yahoo_ticker": "MANUFGBEES.NS",
+    "amfi_code": "153810",
+    "name": "Nippon India Nifty India Manufacturing ETF",
+    "short_name": "MANUFGBEES",
+    "amc": "Nippon India",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty India Manufacturing TRI"
+  },
+  {
+    "ticker": "ELM250",
+    "yahoo_ticker": "ELM250.NS",
+    "amfi_code": "153841",
+    "name": "Edelweiss Nifty LargeMidcap 250 ETF - Growth",
+    "short_name": "ELM250",
+    "amc": "Edelweiss",
+    "category": "Equity - Midcap",
+    "index_tracked": "Nifty LargeMidcap 250 TRI"
+  },
+  {
+    "ticker": "AONEGOLD",
+    "yahoo_ticker": "AONEGOLD.NS",
+    "amfi_code": "153826",
+    "name": "ANGEL ONE GOLD ETF",
+    "short_name": "AONEGOLD",
+    "amc": null,
+    "category": "Commodity",
+    "index_tracked": "Domestic price of Gold"
+  },
+  {
+    "ticker": "SML100CASE",
+    "yahoo_ticker": "SML100CASE.NS",
+    "amfi_code": "153837",
+    "name": "Zerodha Nifty Smallcap 100 ETF",
+    "short_name": "SML100CASE",
+    "amc": "Zerodha",
+    "category": "Equity - Smallcap",
+    "index_tracked": "Nifty Smallcap 100 Index"
+  },
+  {
+    "ticker": "GROWWRLTY",
+    "yahoo_ticker": "GROWWRLTY.NS",
+    "amfi_code": "153899",
+    "name": "Groww Nifty Realty ETF",
+    "short_name": "GROWWRLTY",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Index"
+  },
+  {
+    "ticker": "ELIQUID",
+    "yahoo_ticker": "ELIQUID.NS",
+    "amfi_code": "153920",
+    "name": "Edelweiss Nifty 1D Rate Liquid ETF - Growth",
+    "short_name": "ELIQUID",
+    "amc": "Edelweiss",
+    "category": "Debt",
+    "index_tracked": "Nifty 1D Rate Index (Debt Index)"
+  },
+  {
+    "ticker": "FLEXIADD",
+    "yahoo_ticker": "FLEXIADD.NS",
+    "amfi_code": "153874",
+    "name": "DSP Nifty500 Flexicap Quality 30 ETF",
+    "short_name": "FLEXIADD",
+    "amc": "DSP",
+    "category": "Smart Beta - Quality",
+    "index_tracked": "Nifty500 Flexicap Quality 30 TRI"
+  },
+  {
+    "ticker": "MONIFTY100",
+    "yahoo_ticker": "MONIFTY100.NS",
+    "amfi_code": "153928",
+    "name": "Motilal Oswal Nifty 100 ETF",
+    "short_name": "MONIFTY100",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 100 Total Return Index"
+  },
+  {
+    "ticker": "MOENERGY",
+    "yahoo_ticker": "MOENERGY.NS",
+    "amfi_code": "153931",
+    "name": "Motilal Oswal Nifty Energy ETF",
+    "short_name": "MOENERGY",
+    "amc": "Motilal Oswal",
+    "category": "Sectoral - Energy",
+    "index_tracked": "Nifty Energy Index"
+  },
+  {
+    "ticker": "MOMENTUM30",
+    "yahoo_ticker": "MOMENTUM30.NS",
+    "amfi_code": "153904",
+    "name": "Kotak Nifty 200 Momentum 30 ETF",
+    "short_name": "MOMENTUM30",
+    "amc": "Kotak",
+    "category": "Smart Beta - Momentum",
+    "index_tracked": "Nifty 200 Momentum 30 Index"
+  },
+  {
+    "ticker": "NIFTYCASE",
+    "yahoo_ticker": "NIFTYCASE.NS",
+    "amfi_code": "153905",
+    "name": "Zerodha Nifty 50 ETF",
+    "short_name": "NIFTYCASE",
+    "amc": "Zerodha",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Index 50 Index"
+  },
+  {
+    "ticker": "GROWWSC250",
+    "yahoo_ticker": "GROWWSC250.NS",
+    "amfi_code": "153923",
+    "name": "Groww Nifty Smallcap250 ETF",
+    "short_name": "GROWWSC250",
+    "amc": "Groww",
+    "category": "Equity - Smallcap",
+    "index_tracked": "Nifty Smallcap 250 Index - TRI"
+  },
+  {
+    "ticker": "CHOICEGOLD",
+    "yahoo_ticker": "CHOICEGOLD.NS",
+    "amfi_code": "153933",
+    "name": "Choice Gold ETF",
+    "short_name": "CHOICEGOLD",
+    "amc": null,
+    "category": "Commodity",
+    "index_tracked": "Gold"
+  },
+  {
+    "ticker": "ENERGY",
+    "yahoo_ticker": "ENERGY.NS",
+    "amfi_code": "153945",
+    "name": "Mirae Asset Nifty Energy ETF",
+    "short_name": "ENERGY",
+    "amc": "Mirae Asset",
+    "category": "Sectoral - Energy",
+    "index_tracked": "Nifty Energy"
+  },
+  {
+    "ticker": "SMALL250",
+    "yahoo_ticker": "SMALL250.NS",
+    "amfi_code": "153946",
+    "name": "Mirae Asset Nifty Smallcap 250 ETF",
+    "short_name": "SMALL250",
+    "amc": "Mirae Asset",
+    "category": "Equity - Smallcap",
+    "index_tracked": "Nifty Smallcap 250"
+  },
+  {
+    "ticker": "GROWWMC150",
+    "yahoo_ticker": "GROWWMC150.NS",
+    "amfi_code": "153940",
+    "name": "Groww Nifty Midcap 150 ETF",
+    "short_name": "GROWWMC150",
+    "amc": "Groww",
+    "category": "Equity - Midcap",
+    "index_tracked": "Nifty Midcap 150 Index - TRI"
+  },
+  {
+    "ticker": "CHEMICAL",
+    "yahoo_ticker": "CHEMICAL.NS",
+    "amfi_code": "153934",
+    "name": "Kotak Nifty Chemicals ETF",
+    "short_name": "CHEMICAL",
+    "amc": "Kotak",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Chemicals Index (TRI)"
+  },
+  {
+    "ticker": "MOIPO",
+    "yahoo_ticker": "MOIPO.NS",
+    "amfi_code": "154003",
+    "name": "Motilal Oswal BSE Select IPO ETF",
+    "short_name": "MOIPO",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE Select IPO Total Return Index"
+  },
+  {
+    "ticker": "AONETMMQ50",
+    "yahoo_ticker": "AONETMMQ50.NS",
+    "amfi_code": "153957",
+    "name": "ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 ETF",
+    "short_name": "AONETMMQ50",
+    "amc": null,
+    "category": "Smart Beta - Momentum",
+    "index_tracked": "Nifty Total Market Momentum Quality 50 TRI"
+  },
+  {
+    "ticker": "ESENSEX",
+    "yahoo_ticker": "ESENSEX.NS",
+    "amfi_code": "153947",
+    "name": "Edelweiss BSE Sensex ETF - Growth",
+    "short_name": "ESENSEX",
+    "amc": "Edelweiss",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE Sensex TRI"
+  },
+  {
+    "ticker": "ENIFTY",
+    "yahoo_ticker": "ENIFTY.NS",
+    "amfi_code": "153966",
+    "name": "Edelweiss Nifty 50 ETF - Growth",
+    "short_name": "ENIFTY",
+    "amc": "Edelweiss",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty 50 TRI"
+  },
+  {
+    "ticker": "MOSERVICE",
+    "yahoo_ticker": "MOSERVICE.NS",
+    "amfi_code": "154033",
+    "name": "Motilal Oswal Nifty Services Sector ETF",
+    "short_name": "MOSERVICE",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Services Sector Total Return Index"
+  },
+  {
+    "ticker": "MSCIADD",
+    "yahoo_ticker": "MSCIADD.NS",
+    "amfi_code": "153975",
+    "name": "DSP MSCI INDIA ETF",
+    "short_name": "MSCIADD",
+    "amc": "DSP",
+    "category": "Equity - Broad Market",
+    "index_tracked": "MSCI India Index"
+  },
+  {
+    "ticker": "MOMNC",
+    "yahoo_ticker": "MOMNC.NS",
+    "amfi_code": "154062",
+    "name": "Motilal Oswal Nifty MNC ETF",
+    "short_name": "MOMNC",
+    "amc": "Motilal Oswal",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty MNC ETF Total Return Index"
+  },
+  {
+    "ticker": "GROWWCAPM",
+    "yahoo_ticker": "GROWWCAPM.NS",
+    "amfi_code": "153907",
+    "name": "Groww Nifty Capital Markets ETF",
+    "short_name": "GROWWCAPM",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Capital Markets Index"
+  },
+  {
+    "ticker": "GOLDBND",
+    "yahoo_ticker": "GOLDBND.NS",
+    "amfi_code": "153930",
+    "name": "Bandhan Gold ETF",
+    "short_name": "GOLDBND",
+    "amc": "Bandhan",
+    "category": "Commodity",
+    "index_tracked": "Commodity - Gold"
+  },
+  {
+    "ticker": "SILVERBND",
+    "yahoo_ticker": "SILVERBND.NS",
+    "amfi_code": "153929",
+    "name": "Bandhan Silver ETF",
+    "short_name": "SILVERBND",
+    "amc": "Bandhan",
+    "category": "Commodity",
+    "index_tracked": "Commodity - Silver"
+  },
+  {
+    "ticker": "SMALLADD",
+    "yahoo_ticker": "SMALLADD.NS",
+    "amfi_code": "154024",
+    "name": "DSP Nifty Smallcap 250 ETF",
+    "short_name": "SMALLADD",
+    "amc": "DSP",
+    "category": "Equity - Smallcap",
+    "index_tracked": "Nifty Smallcap 250 Index"
+  },
+  {
+    "ticker": "MIDCAPADD",
+    "yahoo_ticker": "MIDCAPADD.NS",
+    "amfi_code": "154025",
+    "name": "DSP Nifty Midcap 150 ETF",
+    "short_name": "MIDCAPADD",
+    "amc": "DSP",
+    "category": "Equity - Midcap",
+    "index_tracked": "Nifty Midcap 150 Index"
+  },
+  {
+    "ticker": "DIVIDEND",
+    "yahoo_ticker": "DIVIDEND.NS",
+    "amfi_code": "154061",
+    "name": "Mirae Asset BSE 500 Dividend Leaders 50 ETF",
+    "short_name": "DIVIDEND",
+    "amc": "Mirae Asset",
+    "category": "Smart Beta - Dividend",
+    "index_tracked": "BSE 500 Dividend Leaders"
+  },
+  {
+    "ticker": "TOP20",
+    "yahoo_ticker": "TOP20.NS",
+    "amfi_code": "154060",
+    "name": "Mirae Asset Nifty Top 20 Equal Weight ETF",
+    "short_name": "TOP20",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Top 20 Equal Weight"
+  },
+  {
+    "ticker": "GROWWMETAL",
+    "yahoo_ticker": "GROWWMETAL.NS",
+    "amfi_code": "154034",
+    "name": "Groww Nifty Metal ETF",
+    "short_name": "GROWWMETAL",
+    "amc": "Groww",
+    "category": "Sectoral - Metals",
+    "index_tracked": "Nifty Metal Index"
+  },
+  {
+    "ticker": "TWCGOLDETF",
+    "yahoo_ticker": "TWCGOLDETF.NS",
+    "amfi_code": "154092",
+    "name": "The Wealth Company Gold ETF",
+    "short_name": "TWCGOLDETF",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "Commodity"
+  },
+  {
+    "ticker": "NEXT50ADD",
+    "yahoo_ticker": "NEXT50ADD.NS",
+    "amfi_code": "154087",
+    "name": "DSP Nifty Next 50 ETF",
+    "short_name": "NEXT50ADD",
+    "amc": "DSP",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Next 50 TRI"
+  },
+  {
+    "ticker": "NEXT50ETF",
+    "yahoo_ticker": "NEXT50ETF.NS",
+    "amfi_code": "154101",
+    "name": "Kotak Nifty Next 50 ETF",
+    "short_name": "NEXT50ETF",
+    "amc": "Kotak",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Next 50 Index"
+  },
+  {
+    "ticker": "GROWWCHEM",
+    "yahoo_ticker": "GROWWCHEM.NS",
+    "amfi_code": "154111",
+    "name": "Groww Nifty Chemicals ETF",
+    "short_name": "GROWWCHEM",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Chemicals Index - TRI"
+  },
+  {
+    "ticker": "GROWWPSE",
+    "yahoo_ticker": "GROWWPSE.NS",
+    "amfi_code": "154163",
+    "name": "Groww Nifty PSE ETF",
+    "short_name": "GROWWPSE",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty PSE Index - TRI"
+  },
+  {
+    "ticker": "HEALTHCARE",
+    "yahoo_ticker": "HEALTHCARE.NS",
+    "amfi_code": "154169",
+    "name": "Mirae Asset Nifty 500 Healthcare ETF",
+    "short_name": "HEALTHCARE",
+    "amc": "Mirae Asset",
+    "category": "Sectoral - Healthcare",
+    "index_tracked": "Nifty 500 Healthcare Index"
+  },
+  {
+    "ticker": "INFRA",
+    "yahoo_ticker": "INFRA.NS",
+    "amfi_code": "154181",
+    "name": "Mirae Asset Nifty India Infrastructure & Logistics ETF",
+    "short_name": "INFRA",
+    "amc": "Mirae Asset",
+    "category": "Sectoral - Infrastructure",
+    "index_tracked": "Nifty India Infrastructure & Logistics"
+  },
+  {
+    "ticker": "DEFENCE",
+    "yahoo_ticker": "DEFENCE.NS",
+    "amfi_code": "154182",
+    "name": "Mirae Asset BSE India Defence ETF",
+    "short_name": "DEFENCE",
+    "amc": "Mirae Asset",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE India Defence"
+  },
+  {
+    "ticker": "ABSLMSCIN",
+    "yahoo_ticker": "ABSLMSCIN.NS",
+    "amfi_code": "154220",
+    "name": "Aditya Birla Sun Life MSCI India ETF",
+    "short_name": "ABSLMSCIN",
+    "amc": "Aditya Birla",
+    "category": "Equity - Broad Market",
+    "index_tracked": "MSCI India Index"
+  },
+  {
+    "ticker": "AONESILVER",
+    "yahoo_ticker": "AONESILVER.NS",
+    "amfi_code": "154205",
+    "name": "ANGEL ONE SILVER ETF",
+    "short_name": "AONESILVER",
+    "amc": null,
+    "category": "Commodity",
+    "index_tracked": "Domestic price of Silver"
+  },
+  {
+    "ticker": "ABSL10BANK",
+    "yahoo_ticker": "ABSL10BANK.NS",
+    "amfi_code": "154224",
+    "name": "Aditya Birla Sun Life BSE Top 10 Banks ETF",
+    "short_name": "ABSL10BANK",
+    "amc": "Aditya Birla",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "BSE Top 10 Banks Index"
+  },
+  {
+    "ticker": "GROWWHOSPI",
+    "yahoo_ticker": "GROWWHOSPI.NS",
+    "amfi_code": "154199",
+    "name": "Groww BSE Hospitals ETF",
+    "short_name": "GROWWHOSPI",
+    "amc": "Groww",
+    "category": "Equity - Broad Market",
+    "index_tracked": "BSE Hospitals Index"
+  },
+  {
+    "ticker": "SBIMIDMOM",
+    "yahoo_ticker": "SBIMIDMOM.NS",
+    "amfi_code": "154237",
+    "name": "SBI Nifty Midcap 150 Momentum 50 ETF",
+    "short_name": "SBIMIDMOM",
+    "amc": "SBI",
+    "category": "Smart Beta - Momentum",
+    "index_tracked": "Nifty Midcap 150 Momentum 50 Index"
+  },
+  {
+    "ticker": "BANK10ADD",
+    "yahoo_ticker": "BANK10ADD.NS",
+    "amfi_code": "154256",
+    "name": "DSP BSE Top 10 Banks ETF",
+    "short_name": "BANK10ADD",
+    "amc": "DSP",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "BSE Top 10 Banks Index (TRI)"
+  },
+  {
+    "ticker": "HSBCGOLD",
+    "yahoo_ticker": "HSBCGOLD.NS",
+    "amfi_code": "154294",
+    "name": "HSBC Gold ETF",
+    "short_name": "HSBCGOLD",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "Commodity"
+  },
+  {
+    "ticker": "GROWWPSUBK",
+    "yahoo_ticker": "GROWWPSUBK.NS",
+    "amfi_code": "154277",
+    "name": "Groww Nifty PSU Bank ETF",
+    "short_name": "GROWWPSUBK",
+    "amc": "Groww",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty PSU Bank Index - TRI"
+  },
+  {
+    "ticker": "VALUE",
+    "yahoo_ticker": "VALUE.NS",
+    "amfi_code": "154299",
+    "name": "Mirae Asset Nifty 500 Value 50 ETF",
+    "short_name": "VALUE",
+    "amc": "Mirae Asset",
+    "category": "Smart Beta - Value",
+    "index_tracked": "Nifty 500 Value 50"
+  },
+  {
+    "ticker": "SBINMID150",
+    "yahoo_ticker": "SBINMID150.NS",
+    "amfi_code": "154305",
+    "name": "SBI Nifty Midcap 150 ETF",
+    "short_name": "SBINMID150",
+    "amc": "SBI",
+    "category": "Equity - Midcap",
+    "index_tracked": "Nifty Midcap 150 Index"
+  },
+  {
+    "ticker": "MOBANK10",
+    "yahoo_ticker": "MOBANK10.NS",
+    "amfi_code": "154322",
+    "name": "Motilal Oswal BSE Top 10 Banks ETF",
+    "short_name": "MOBANK10",
+    "amc": "Motilal Oswal",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "BSE Top 10 Banks Total Return Index"
+  },
+  {
+    "ticker": "FMCGADD",
+    "yahoo_ticker": "FMCGADD.NS",
+    "amfi_code": "154357",
+    "name": "DSP Nifty FMCG ETF",
+    "short_name": "FMCGADD",
+    "amc": "DSP",
+    "category": "Sectoral - FMCG",
+    "index_tracked": "Nifty FMCG Index (TRI)"
+  },
+  {
+    "ticker": "ENEXT50",
+    "yahoo_ticker": "ENEXT50.NS",
+    "amfi_code": "154347",
+    "name": "Edelweiss Nifty Next 50 ETF",
+    "short_name": "ENEXT50",
+    "amc": "Edelweiss",
+    "category": "Equity - Broad Market",
+    "index_tracked": "Nifty Next 50 Total Return Index"
+  },
+  {
+    "ticker": "SBISMLETF",
+    "yahoo_ticker": "SBISMLETF.NS",
+    "amfi_code": "154353",
+    "name": "SBI Nifty Smallcap 250 ETF",
+    "short_name": "SBISMLETF",
+    "amc": "SBI",
+    "category": "Equity - Smallcap",
+    "index_tracked": "Nifty Smallcap 250 Index"
+  },
+  {
+    "ticker": "SBIVALETF",
+    "yahoo_ticker": "SBIVALETF.NS",
+    "amfi_code": "154354",
+    "name": "SBI Nifty200 Value 30 ETF",
+    "short_name": "SBIVALETF",
+    "amc": "SBI",
+    "category": "Smart Beta - Value",
+    "index_tracked": "Nifty200 Value 30 Index"
+  },
+  {
+    "ticker": "PVTBKGROWW",
+    "yahoo_ticker": "PVTBKGROWW.NS",
+    "amfi_code": "154345",
+    "name": "Groww Nifty Private Bank ETF",
+    "short_name": "PVTBKGROWW",
+    "amc": "Groww",
+    "category": "Sectoral - Banking & Finance",
+    "index_tracked": "Nifty Private Bank Index - TRI"
+  },
+  {
+    "ticker": "MSCI360",
+    "yahoo_ticker": "MSCI360.NS",
+    "amfi_code": null,
+    "name": "MSCI India Index",
+    "short_name": "MSCI360",
+    "amc": null,
+    "category": "Equity - Broad Market",
+    "index_tracked": "MSCI India Index"
+  }
+]
